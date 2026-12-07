@@ -1,0 +1,92 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://ui/popups/hint_popup.gd" id="1_hp"]
+[ext_resource type="PackedScene" path="res://characters/hero_character.tscn" id="2_hero"]
+[ext_resource type="Script" path="res://ui/components/juicy_button.gd" id="3_jb"]
+
+[node name="HintPopup" type="CanvasLayer"]
+layer = 25
+script = ExtResource("1_hp")
+
+[node name="OverlayRoot" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+
+[node name="Backdrop" type="ColorRect" parent="OverlayRoot"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+color = Color(0.08, 0.05, 0.12, 0.70)
+
+[node name="Center" type="CenterContainer" parent="OverlayRoot"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+
+[node name="Card" type="PanelContainer" parent="OverlayRoot/Center"]
+custom_minimum_size = Vector2(900, 0)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="OverlayRoot/Center/Card"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Title" type="Label" parent="OverlayRoot/Center/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28, 0.15, 0.08, 1)
+theme_override_font_sizes/font_size = 50
+text = "Need a Hint?"
+horizontal_alignment = 1
+
+[node name="TierBadge" type="Label" parent="OverlayRoot/Center/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.56, 0.34, 0.14, 1)
+theme_override_font_sizes/font_size = 28
+text = "Hints unlocked: 1 of 3"
+horizontal_alignment = 1
+
+[node name="HeroWrap" type="CenterContainer" parent="OverlayRoot/Center/Card/VBox"]
+layout_mode = 2
+
+[node name="HeroCharacter" parent="OverlayRoot/Center/Card/VBox/HeroWrap" instance=ExtResource("2_hero")]
+custom_minimum_size = Vector2(230, 230)
+layout_mode = 2
+
+[node name="HintsList" type="VBoxContainer" parent="OverlayRoot/Center/Card/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ButtonsRow" type="HBoxContainer" parent="OverlayRoot/Center/Card/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="NextHintBtn" type="Button" parent="OverlayRoot/Center/Card/VBox/ButtonsRow"]
+custom_minimum_size = Vector2(0, 102)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 34
+text = "Next Hint"
+script = ExtResource("3_jb")
+style_preset = 1
+
+[node name="OkBtn" type="Button" parent="OverlayRoot/Center/Card/VBox/ButtonsRow"]
+custom_minimum_size = Vector2(0, 102)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 38
+text = "Got It!"
+script = ExtResource("3_jb")
+style_preset = 0

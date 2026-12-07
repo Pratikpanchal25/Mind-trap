@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 2
+title = "Freeze Warning"
+prompt_text = "Turn off the shower! Leo is freezing!"
+difficulty = 1
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("Tapping the showerhead won't stop the pipe.", "Look along the standing chrome pipe.", "Tap the round red valve knob on the pipe!")
+success_feedback = "Good eye! You shut off the water right at the pipe valve."
+scene_path = "res://levels/level_02_shower_valve.tscn"
+reward_coins = 25
+par_time_seconds = 25.0
+chapter_name = "Chapter 1: First Traps"

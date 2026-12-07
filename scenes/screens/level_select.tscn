@@ -1,0 +1,104 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/level_select.gd" id="1_ls"]
+[ext_resource type="Texture2D" path="res://assets/art/bg_riddle_cream.png" id="2_bg"]
+[ext_resource type="PackedScene" path="res://ui/components/screen_header.tscn" id="3_sh"]
+
+[node name="LevelSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ls")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Dim" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14, 0.09, 0.18, 0.0)
+
+[node name="SafeArea" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -504.0
+offset_top = 84.0
+offset_right = 504.0
+offset_bottom = -60.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 22
+
+[node name="ScreenHeader" parent="SafeArea" instance=ExtResource("3_sh")]
+layout_mode = 2
+header_theme = 3
+title_text = "All Levels"
+
+[node name="StatsPill" type="PanelContainer" parent="SafeArea"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="StatsLabel" type="Label" parent="SafeArea/StatsPill"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+text = "Solved: 0 / 12   •   Stars: 0 / 36"
+horizontal_alignment = 1
+
+[node name="Scroll" type="ScrollContainer" parent="SafeArea"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="GridWrap" type="CenterContainer" parent="SafeArea/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LevelGrid" type="GridContainer" parent="SafeArea/Scroll/GridWrap"]
+layout_mode = 2
+theme_override_constants/h_separation = 18
+theme_override_constants/v_separation = 24
+columns = 3
+
+[node name="ToastLayer" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="ToastLabel" type="Label" parent="ToastLayer"]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -360.0
+offset_top = -140.0
+offset_right = 360.0
+offset_bottom = -70.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.15, 0.08, 0.18, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 30
+text = "Coming soon!"
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 11
+title = "Sticky Fly Trap"
+prompt_text = "Help the frog catch the fast fly."
+difficulty = 2
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("The fly dodges your net and finger easily.", "Flies love sweet food—and get stuck in sticky goo!", "Pour the honey jar onto the flat stone, then tap the frog!")
+success_feedback = "Sweet trap! Once the fly landed in sticky honey, the frog got dinner."
+scene_path = "res://levels/level_11_sticky_fly.tscn"
+reward_coins = 30
+par_time_seconds = 35.0
+chapter_name = "Chapter 2: Think Again"

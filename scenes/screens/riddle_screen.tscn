@@ -1,0 +1,230 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/riddle_screen.gd" id="1_rs"]
+[ext_resource type="PackedScene" path="res://ui/components/gameplay_background.tscn" id="2_gbg"]
+[ext_resource type="PackedScene" path="res://ui/components/screen_header.tscn" id="3_sh"]
+[ext_resource type="Script" path="res://ui/components/juicy_button.gd" id="4_jb"]
+[ext_resource type="PackedScene" path="res://characters/hero_character.tscn" id="6_hero"]
+[ext_resource type="Texture2D" path="res://assets/icons/icon_hint.png" id="7_hint"]
+[ext_resource type="Texture2D" path="res://assets/icons/icon_skip.png" id="8_skip"]
+
+[node name="RiddleScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rs")
+
+[node name="GameplayBackground" parent="." instance=ExtResource("2_gbg")]
+layout_mode = 1
+
+[node name="PurpleWash" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.16, 0.08, 0.25, 0.0)
+
+[node name="SafeArea" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -512.0
+offset_top = 72.0
+offset_right = 512.0
+offset_bottom = -48.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="ScreenHeader" parent="SafeArea" instance=ExtResource("3_sh")]
+layout_mode = 2
+header_theme = 3
+title_text = "Riddle • Hard"
+
+[node name="MainScroll" type="ScrollContainer" parent="SafeArea"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="ScrollVBox" type="VBoxContainer" parent="SafeArea/MainScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 22
+
+[node name="MetaRow" type="HBoxContainer" parent="SafeArea/MainScroll/ScrollVBox"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="HeroCharacter" parent="SafeArea/MainScroll/ScrollVBox/MetaRow" instance=ExtResource("6_hero")]
+custom_minimum_size = Vector2(188, 188)
+layout_mode = 2
+show_thought_bubble = true
+
+[node name="MetaCard" type="PanelContainer" parent="SafeArea/MainScroll/ScrollVBox/MetaRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MetaVBox" type="VBoxContainer" parent="SafeArea/MainScroll/ScrollVBox/MetaRow/MetaCard"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="CatLabel" type="Label" parent="SafeArea/MainScroll/ScrollVBox/MetaRow/MetaCard/MetaVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.88, 0.78, 1, 1)
+theme_override_font_sizes/font_size = 34
+text = "Lateral Thinking • 1 / 6"
+
+[node name="RiddleTitleLabel" type="Label" parent="SafeArea/MainScroll/ScrollVBox/MetaRow/MetaCard/MetaVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.96, 0.88, 1)
+theme_override_font_sizes/font_size = 46
+text = "Dry Above the Collar"
+autowrap_mode = 2
+
+[node name="RewardInfoLabel" type="Label" parent="SafeArea/MainScroll/ScrollVBox/MetaRow/MetaCard/MetaVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.86, 0.34, 1)
+theme_override_font_sizes/font_size = 32
+text = "Reward: +35 coins"
+
+[node name="ParchmentCard" type="PanelContainer" parent="SafeArea/MainScroll/ScrollVBox"]
+custom_minimum_size = Vector2(0, 640)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ParchmentVBox" type="VBoxContainer" parent="SafeArea/MainScroll/ScrollVBox/ParchmentCard"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 24
+
+[node name="QuestionLabel" type="Label" parent="SafeArea/MainScroll/ScrollVBox/ParchmentCard/ParchmentVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.24, 0.14, 0.08, 1)
+theme_override_constants/line_spacing = 14
+theme_override_font_sizes/font_size = 56
+text = "Riddle question appears here."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="HintsBox" type="VBoxContainer" parent="SafeArea/MainScroll/ScrollVBox/ParchmentCard/ParchmentVBox"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ExplanationCard" type="PanelContainer" parent="SafeArea/MainScroll/ScrollVBox/ParchmentCard/ParchmentVBox"]
+visible = false
+layout_mode = 2
+
+[node name="ExpVBox" type="VBoxContainer" parent="SafeArea/MainScroll/ScrollVBox/ParchmentCard/ParchmentVBox/ExplanationCard"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ResultBanner" type="Label" parent="SafeArea/MainScroll/ScrollVBox/ParchmentCard/ParchmentVBox/ExplanationCard/ExpVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.56, 0.22, 1)
+theme_override_font_sizes/font_size = 44
+text = "Correct!"
+horizontal_alignment = 1
+
+[node name="AnswerTitle" type="Label" parent="SafeArea/MainScroll/ScrollVBox/ParchmentCard/ParchmentVBox/ExplanationCard/ExpVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.22, 0.12, 0.06, 1)
+theme_override_font_sizes/font_size = 42
+text = "Answer: ..."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ExpBody" type="Label" parent="SafeArea/MainScroll/ScrollVBox/ParchmentCard/ParchmentVBox/ExplanationCard/ExpVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28, 0.18, 0.12, 1)
+theme_override_constants/line_spacing = 10
+theme_override_font_sizes/font_size = 36
+text = "Explanation..."
+autowrap_mode = 3
+
+[node name="TrapClueLabel" type="Label" parent="SafeArea/MainScroll/ScrollVBox/ParchmentCard/ParchmentVBox/ExplanationCard/ExpVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.56, 0.24, 0.62, 1)
+theme_override_constants/line_spacing = 8
+theme_override_font_sizes/font_size = 34
+text = "Key Insight: ..."
+autowrap_mode = 3
+
+[node name="InputSection" type="HBoxContainer" parent="SafeArea/MainScroll/ScrollVBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="AnswerInput" type="LineEdit" parent="SafeArea/MainScroll/ScrollVBox/InputSection"]
+custom_minimum_size = Vector2(0, 134)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 42
+placeholder_text = "Type your answer..."
+clear_button_enabled = true
+
+[node name="SubmitBtn" type="Button" parent="SafeArea/MainScroll/ScrollVBox/InputSection"]
+custom_minimum_size = Vector2(276, 134)
+layout_mode = 2
+theme_override_font_sizes/font_size = 44
+text = "Submit"
+script = ExtResource("4_jb")
+style_preset = 0
+corner_radius = 56
+
+[node name="FeedbackLabel" type="Label" parent="SafeArea/MainScroll/ScrollVBox"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.18, 0.16, 1)
+theme_override_font_sizes/font_size = 36
+text = "Not quite — think about what assumption you made!"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="BottomControls" type="HBoxContainer" parent="SafeArea"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="HintBtn" type="Button" parent="SafeArea/BottomControls"]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/icon_max_width = 50
+theme_override_font_sizes/font_size = 38
+text = "  Hint (0/3)"
+icon = ExtResource("7_hint")
+script = ExtResource("4_jb")
+style_preset = 0
+corner_radius = 54
+
+[node name="RevealBtn" type="Button" parent="SafeArea/BottomControls"]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 36
+text = "Reveal (-75)"
+script = ExtResource("4_jb")
+style_preset = 1
+corner_radius = 54
+
+[node name="NextBtn" type="Button" parent="SafeArea/BottomControls"]
+custom_minimum_size = Vector2(236, 128)
+layout_mode = 2
+theme_override_constants/icon_max_width = 44
+theme_override_font_sizes/font_size = 38
+text = "  Next"
+icon = ExtResource("8_skip")
+script = ExtResource("4_jb")
+style_preset = 5
+corner_radius = 54

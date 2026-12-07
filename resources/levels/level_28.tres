@@ -1,0 +1,186 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_definition.gd" id="2_pd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_object_data.gd" id="3_pod"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_slot_data.gd" id="4_psd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_rule_data.gd" id="5_prd"]
+
+[sub_resource type="Resource" id="obj_0"]
+script = ExtResource("3_pod")
+object_id = "g1"
+display_name = "Ruby A"
+visual_type = "ruby_gem"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(105.0, 745.0)
+stage_size = Vector2(225.0, 225.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+weight = 5.0
+
+[sub_resource type="Resource" id="obj_1"]
+script = ExtResource("3_pod")
+object_id = "g2"
+display_name = "Ruby B"
+visual_type = "ruby_gem"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(387.0, 745.0)
+stage_size = Vector2(225.0, 225.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+weight = 5.0
+
+[sub_resource type="Resource" id="obj_2"]
+script = ExtResource("3_pod")
+object_id = "g3"
+display_name = "Ruby C"
+visual_type = "ruby_gem"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(670.0, 745.0)
+stage_size = Vector2(225.0, 225.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+weight = 2.0
+
+[sub_resource type="Resource" id="slot_0"]
+script = ExtResource("4_psd")
+slot_id = "s_left"
+label = "Left Pan"
+stage_position = Vector2(85.0, 270.0)
+stage_size = Vector2(330.0, 250.0)
+accepted_object_id = ""
+snap_on_drop = true
+slot_color = Color(0.980, 0.840, 0.360, 0.550)
+
+[sub_resource type="Resource" id="slot_1"]
+script = ExtResource("4_psd")
+slot_id = "s_right"
+label = "Right Pan"
+stage_position = Vector2(585.0, 270.0)
+stage_size = Vector2(330.0, 250.0)
+accepted_object_id = ""
+snap_on_drop = true
+slot_color = Color(0.980, 0.840, 0.360, 0.550)
+
+[sub_resource type="Resource" id="slot_2"]
+script = ExtResource("4_psd")
+slot_id = "cushion"
+label = "Fake Gem Cushion"
+stage_position = Vector2(295.0, 1130.0)
+stage_size = Vector2(410.0, 260.0)
+accepted_object_id = "g3"
+snap_on_drop = true
+slot_color = Color(0.72, 0.36, 0.84, 0.550)
+
+[sub_resource type="Resource" id="rule_0"]
+script = ExtResource("5_prd")
+rule_id = "win_g3"
+trigger = 1
+source_id = "g3"
+target_id = "cushion"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 0
+result_target_id = ""
+result_value = ""
+feedback_text = ""
+hero_expression = 2
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_1"]
+script = ExtResource("5_prd")
+rule_id = "w_g1"
+trigger = 1
+source_id = "g1"
+target_id = "cushion"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Nope — weigh the gems on the pans to find the LIGHTER one!"
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="rule_2"]
+script = ExtResource("5_prd")
+rule_id = "w_g2"
+trigger = 1
+source_id = "g2"
+target_id = "cushion"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "That gem is full weight! Weigh again carefully."
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="pdef_main"]
+script = ExtResource("2_pd")
+objects = Array[ExtResource("3_pod")]([SubResource("obj_0"), SubResource("obj_1"), SubResource("obj_2")])
+slots = Array[ExtResource("4_psd")]([SubResource("slot_0"), SubResource("slot_1"), SubResource("slot_2")])
+rules = Array[ExtResource("5_prd")]([SubResource("rule_0"), SubResource("rule_1"), SubResource("rule_2")])
+solution_mode = 2
+enable_live_scale_pans = true
+scale_left_slot_id = "s_left"
+scale_right_slot_id = "s_right"
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 28
+title = "Fake Gem"
+prompt_text = "Find the lighter fake gem and put it on the cushion."
+difficulty = 4
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("All three ruby gems look completely identical.", "Compare two gems on the left and right scale pans! If balanced, the third is fake.", "Place the lighter fake gem onto the purple velvet cushion!")
+success_feedback = "Pure deductive weighing! Real gems weigh 5 each; the lighter fake rises."
+reward_coins = 45
+par_time_seconds = 50.0
+chapter_name = "Chapter 4: Master Traps"
+puzzle_definition = SubResource("pdef_main")

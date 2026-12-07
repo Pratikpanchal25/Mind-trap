@@ -1,0 +1,216 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_definition.gd" id="2_pd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_object_data.gd" id="3_pod"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_slot_data.gd" id="4_psd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_rule_data.gd" id="5_prd"]
+
+[sub_resource type="Resource" id="obj_0"]
+script = ExtResource("3_pod")
+object_id = "battery"
+display_name = "Battery"
+visual_type = "battery"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(45.0, 585.0)
+stage_size = Vector2(300.0, 245.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = false
+can_drag = false
+can_rotate = false
+is_connectable = true
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_1"]
+script = ExtResource("3_pod")
+object_id = "fuse"
+display_name = "Broken Fuse"
+visual_type = "fuse"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(360.0, 195.0)
+stage_size = Vector2(280.0, 210.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = false
+can_drag = false
+can_rotate = false
+is_connectable = true
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_2"]
+script = ExtResource("3_pod")
+object_id = "resistor"
+display_name = "Resistor"
+visual_type = "resistor"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(360.0, 595.0)
+stage_size = Vector2(280.0, 210.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = false
+can_drag = false
+can_rotate = false
+is_connectable = true
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_3"]
+script = ExtResource("3_pod")
+object_id = "led"
+display_name = "Green LED"
+visual_type = "led"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(685.0, 560.0)
+stage_size = Vector2(270.0, 300.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = false
+can_drag = false
+can_rotate = false
+is_connectable = true
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_4"]
+script = ExtResource("3_pod")
+object_id = "power_switch"
+display_name = "Switch"
+visual_type = "power_switch"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(360.0, 1080.0)
+stage_size = Vector2(280.0, 265.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = false
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+cycle_states = PackedStringArray("default", "on")
+
+[sub_resource type="Resource" id="rule_0"]
+script = ExtResource("5_prd")
+rule_id = "s0_circ"
+trigger = 10
+source_id = "circuit"
+target_id = ""
+required_step = 0
+required_source_state = ""
+required_target_state = ""
+result_action = 6
+result_target_id = ""
+result_value = ""
+feedback_text = ""
+hero_expression = 1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_1"]
+script = ExtResource("5_prd")
+rule_id = "s1_sw"
+trigger = 0
+source_id = "power_switch"
+target_id = ""
+required_step = 1
+required_source_state = ""
+required_target_state = ""
+result_action = 0
+result_target_id = "led"
+result_value = "lit"
+feedback_text = ""
+hero_expression = 2
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_2"]
+script = ExtResource("5_prd")
+rule_id = "w_fuse"
+trigger = 6
+source_id = "fuse"
+target_id = ""
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "That glass fuse is broken! Route through the resistor."
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="rule_3"]
+script = ExtResource("5_prd")
+rule_id = "w_sw0"
+trigger = 0
+source_id = "power_switch"
+target_id = ""
+required_step = 0
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Wire Battery -> Resistor -> LED before flipping the switch!"
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="pdef_main"]
+script = ExtResource("2_pd")
+objects = Array[ExtResource("3_pod")]([SubResource("obj_0"), SubResource("obj_1"), SubResource("obj_2"), SubResource("obj_3"), SubResource("obj_4")])
+slots = Array[ExtResource("4_psd")]([])
+rules = Array[ExtResource("5_prd")]([SubResource("rule_0"), SubResource("rule_1"), SubResource("rule_2"), SubResource("rule_3")])
+solution_mode = 2
+expected_connections = PackedStringArray("battery->resistor", "resistor->led")
+allow_connections = true
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 15
+title = "Bypass the Break"
+prompt_text = "Light the green lamp safely."
+difficulty = 2
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("Drag from the yellow port dots to draw wires between parts.", "Look closely at the top glass fuse — the filament inside is snapped!", "Wire Battery -> Resistor -> Green LED (skipping the broken fuse), then flip the switch ON!")
+success_feedback = "Smart electrician! Routing past the snapped fuse lit the green LED cleanly."
+reward_coins = 35
+par_time_seconds = 45.0
+chapter_name = "Chapter 2: Think Again"
+puzzle_definition = SubResource("pdef_main")

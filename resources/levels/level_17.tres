@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 17
+title = "Matchstick Equation"
+prompt_text = "Move 1 matchstick to make the equation true!"
+difficulty = 2
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("Right now it reads 6 - 4 = 9.", "Can you turn the minus (-) into a plus (+)?", "Move the bottom-left matchstick from 6 onto the '-' sign to make 5 + 4 = 9!")
+success_feedback = "Brilliant! Moving one stick turns 6 - 4 = 9 into 5 + 4 = 9."
+scene_path = "res://levels/level_17_equation.tscn"
+reward_coins = 35
+par_time_seconds = 45.0
+chapter_name = "Chapter 2: Think Again"

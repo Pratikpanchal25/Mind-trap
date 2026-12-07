@@ -1,0 +1,31 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://ui/components/player_profile_badge.gd" id="1_ppb"]
+
+[node name="PlayerProfileBadge" type="PanelContainer"]
+custom_minimum_size = Vector2(300, 84)
+layout_mode = 2
+script = ExtResource("1_ppb")
+
+[node name="HBox" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="InfoCol" type="VBoxContainer" parent="HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="RankLabel" type="Label" parent="HBox/InfoCol"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.94, 0.72, 1)
+theme_override_font_sizes/font_size = 26
+text = "Explorer • Lv.1"
+
+[node name="StatsLabel" type="Label" parent="HBox/InfoCol"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.88, 0.84, 0.96, 1)
+theme_override_font_sizes/font_size = 22
+text = "0 Solved • 0 Stars"

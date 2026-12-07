@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 16
+title = "Floating Rescue"
+prompt_text = "Get the key out without breaking the bottle."
+difficulty = 2
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("Do not hit the bottle with the hammer!", "Notice the gold key is attached to a floating cork.", "Drag the water pitcher over the bottle neck to float the key up!")
+success_feedback = "Buoyancy FTW! Filling the bottle floated the cork and key straight out."
+scene_path = "res://levels/level_16_floating_key.tscn"
+reward_coins = 35
+par_time_seconds = 35.0
+chapter_name = "Chapter 2: Think Again"

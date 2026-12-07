@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 5
+title = "Upright Chair"
+prompt_text = "Move 2 matchsticks to make the chair stand upright."
+difficulty = 1
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("Two matchsticks are sitting in the wrong spots.", "One stick sits flat at the bottom instead of crowning the backrest.", "Move the bottom bar to the top, and the left post down to be the front-right leg!")
+success_feedback = "Nice spatial flip! Both misplaced matchsticks lock the chair upright."
+scene_path = "res://levels/level_05_chair.tscn"
+reward_coins = 30
+par_time_seconds = 40.0
+chapter_name = "Chapter 1: First Traps"

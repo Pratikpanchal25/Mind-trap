@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 29
+title = "River Crossing"
+prompt_text = "Carry Fox, Duck, and Corn safely to the East bank."
+difficulty = 4
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("Only one passenger fits on the raft at a time.", "Start by ferrying the Duck across so Fox and Corn stay safe.", "Duck -> return empty -> Fox -> bring Duck back -> Corn -> return empty -> Duck!")
+success_feedback = "Master strategist! Zero unsafe pairs left behind."
+scene_path = "res://levels/level_29_river_crossing.tscn"
+reward_coins = 50
+par_time_seconds = 65.0
+chapter_name = "Chapter 4: Master Traps"

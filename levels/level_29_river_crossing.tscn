@@ -1,0 +1,62 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://levels/level_29_river_crossing.gd" id="1_rc"]
+
+[node name="Level29RiverCrossing" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_rc")
+
+[node name="WaterArea" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="RaftBtn" type="Button" parent="."]
+custom_minimum_size = Vector2(284, 156)
+layout_mode = 0
+offset_left = 300.0
+offset_top = 460.0
+offset_right = 584.0
+offset_bottom = 616.0
+theme_override_font_sizes/font_size = 40
+text = "Sail Raft"
+
+[node name="FoxBtn" type="Button" parent="."]
+custom_minimum_size = Vector2(266, 148)
+layout_mode = 0
+offset_left = 28.0
+offset_top = 260.0
+offset_right = 294.0
+offset_bottom = 408.0
+theme_override_font_sizes/font_size = 38
+text = "Fox"
+
+[node name="DuckBtn" type="Button" parent="."]
+custom_minimum_size = Vector2(266, 148)
+layout_mode = 0
+offset_left = 28.0
+offset_top = 440.0
+offset_right = 294.0
+offset_bottom = 588.0
+theme_override_font_sizes/font_size = 38
+text = "Duck"
+
+[node name="CornBtn" type="Button" parent="."]
+custom_minimum_size = Vector2(266, 148)
+layout_mode = 0
+offset_left = 28.0
+offset_top = 620.0
+offset_right = 294.0
+offset_bottom = 768.0
+theme_override_font_sizes/font_size = 38
+text = "Corn"

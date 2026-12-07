@@ -1,0 +1,80 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://ui/components/gameplay_controls.gd" id="1_gc"]
+[ext_resource type="Texture2D" path="res://assets/icons/icon_restart.png" id="2_rst"]
+[ext_resource type="Script" path="res://ui/components/juicy_button.gd" id="3_jb"]
+[ext_resource type="Texture2D" path="res://assets/icons/icon_hint.png" id="4_hint"]
+[ext_resource type="Texture2D" path="res://assets/icons/icon_skip.png" id="5_skip"]
+
+[node name="GameplayControls" type="HBoxContainer"]
+theme_override_constants/separation = 24
+alignment = 1
+script = ExtResource("1_gc")
+
+[node name="RestartBtn" type="Button" parent="."]
+custom_minimum_size = Vector2(132, 132)
+layout_mode = 2
+icon = ExtResource("2_rst")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("3_jb")
+style_preset = 2
+corner_radius = 66
+
+[node name="SpacerL" type="Control" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HintWrap" type="Control" parent="."]
+custom_minimum_size = Vector2(490, 132)
+layout_mode = 2
+
+[node name="HintBtn" type="Button" parent="HintWrap"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/icon_max_width = 64
+theme_override_font_sizes/font_size = 50
+text = "  Hint"
+icon = ExtResource("4_hint")
+script = ExtResource("3_jb")
+style_preset = 0
+corner_radius = 66
+
+[node name="HintBadge" type="PanelContainer" parent="HintWrap"]
+custom_minimum_size = Vector2(58, 58)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -46.0
+offset_top = -14.0
+offset_right = 12.0
+offset_bottom = 44.0
+grow_horizontal = 0
+mouse_filter = 2
+
+[node name="CountLabel" type="Label" parent="HintWrap/HintBadge"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 32
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SpacerR" type="Control" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SkipBtn" type="Button" parent="."]
+custom_minimum_size = Vector2(132, 132)
+layout_mode = 2
+icon = ExtResource("5_skip")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("3_jb")
+style_preset = 2
+corner_radius = 66

@@ -1,0 +1,74 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/riddle_hub.gd" id="1_rh"]
+[ext_resource type="PackedScene" path="res://ui/components/gameplay_background.tscn" id="2_gbg"]
+[ext_resource type="PackedScene" path="res://ui/components/screen_header.tscn" id="3_sh"]
+[ext_resource type="Script" path="res://ui/components/juicy_button.gd" id="4_jb"]
+[ext_resource type="Texture2D" path="res://assets/icons/icon_play.png" id="6_play"]
+
+[node name="RiddleHub" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rh")
+
+[node name="GameplayBackground" parent="." instance=ExtResource("2_gbg")]
+layout_mode = 1
+
+[node name="PurpleWash" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.18, 0.08, 0.28, 0.0)
+
+[node name="SafeArea" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -504.0
+offset_top = 84.0
+offset_right = 504.0
+offset_bottom = -60.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="ScreenHeader" parent="SafeArea" instance=ExtResource("3_sh")]
+layout_mode = 2
+header_theme = 3
+title_text = "Riddle Challenge"
+
+[node name="DiffRow" type="HBoxContainer" parent="SafeArea"]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="QuickPlayBtn" type="Button" parent="SafeArea"]
+custom_minimum_size = Vector2(0, 110)
+layout_mode = 2
+theme_override_constants/icon_max_width = 44
+theme_override_font_sizes/font_size = 42
+text = "  Play Next Unsolved Riddle"
+icon = ExtResource("6_play")
+script = ExtResource("4_jb")
+style_preset = 0
+corner_radius = 48
+
+[node name="Scroll" type="ScrollContainer" parent="SafeArea"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="CatList" type="VBoxContainer" parent="SafeArea/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 14

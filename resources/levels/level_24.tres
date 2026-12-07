@@ -1,0 +1,194 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_definition.gd" id="2_pd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_object_data.gd" id="3_pod"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_slot_data.gd" id="4_psd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_rule_data.gd" id="5_prd"]
+
+[sub_resource type="Resource" id="obj_0"]
+script = ExtResource("3_pod")
+object_id = "kitty"
+display_name = "Perched Kitty"
+visual_type = "kitty"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(325.0, 130.0)
+stage_size = Vector2(350.0, 360.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = false
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_1"]
+script = ExtResource("3_pod")
+object_id = "mattress"
+display_name = "Soft Mattress"
+visual_type = "mattress"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(85.0, 1070.0)
+stage_size = Vector2(370.0, 240.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_2"]
+script = ExtResource("3_pod")
+object_id = "tuna"
+display_name = "Tuna Can"
+visual_type = "tuna_can"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(585.0, 1070.0)
+stage_size = Vector2(270.0, 250.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+
+[sub_resource type="Resource" id="slot_0"]
+script = ExtResource("4_psd")
+slot_id = "land"
+label = "Safe Landing Spot"
+stage_position = Vector2(305.0, 650.0)
+stage_size = Vector2(390.0, 240.0)
+accepted_object_id = "mattress"
+snap_on_drop = true
+slot_color = Color(0.980, 0.840, 0.360, 0.550)
+
+[sub_resource type="Resource" id="rule_0"]
+script = ExtResource("5_prd")
+rule_id = "s0_mat"
+trigger = 1
+source_id = "mattress"
+target_id = "land"
+required_step = 0
+required_source_state = ""
+required_target_state = ""
+result_action = 6
+result_target_id = ""
+result_value = ""
+feedback_text = "Soft pad ready! Now tap kitty or use tuna."
+hero_expression = 1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_1"]
+script = ExtResource("5_prd")
+rule_id = "s1_tap"
+trigger = 0
+source_id = "kitty"
+target_id = ""
+required_step = 1
+required_source_state = ""
+required_target_state = ""
+result_action = 0
+result_target_id = "kitty"
+result_value = "happy"
+feedback_text = ""
+hero_expression = 2
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_2"]
+script = ExtResource("5_prd")
+rule_id = "s1_tuna"
+trigger = 2
+source_id = "tuna"
+target_id = "kitty"
+required_step = 1
+required_source_state = ""
+required_target_state = ""
+result_action = 0
+result_target_id = "kitty"
+result_value = "happy"
+feedback_text = ""
+hero_expression = 2
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_3"]
+script = ExtResource("5_prd")
+rule_id = "w_k0"
+trigger = 0
+source_id = "kitty"
+target_id = ""
+required_step = 0
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "She's too scared without a soft landing pad below!"
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="rule_4"]
+script = ExtResource("5_prd")
+rule_id = "w_t0"
+trigger = 2
+source_id = "tuna"
+target_id = "kitty"
+required_step = 0
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Even tuna won't make her jump onto bare ground!"
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="pdef_main"]
+script = ExtResource("2_pd")
+objects = Array[ExtResource("3_pod")]([SubResource("obj_0"), SubResource("obj_1"), SubResource("obj_2")])
+slots = Array[ExtResource("4_psd")]([SubResource("slot_0")])
+rules = Array[ExtResource("5_prd")]([SubResource("rule_0"), SubResource("rule_1"), SubResource("rule_2"), SubResource("rule_3"), SubResource("rule_4")])
+solution_mode = 2
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 24
+title = "Scared Kitty"
+prompt_text = "Help the kitty climb down safely."
+difficulty = 3
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("She's too scared to jump onto the hard ground!", "Give her a soft place to land directly beneath her.", "Drag the blue mattress into the landing spot, then tap the kitty (or give tuna)!")
+success_feedback = "Soft landing! With the mattress waiting below, she jumped down happily."
+reward_coins = 40
+par_time_seconds = 35.0
+chapter_name = "Chapter 3: Clever Twists"
+puzzle_definition = SubResource("pdef_main")

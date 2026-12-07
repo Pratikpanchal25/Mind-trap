@@ -1,0 +1,270 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=19 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_definition.gd" id="2_pd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_object_data.gd" id="3_pod"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_slot_data.gd" id="4_psd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_rule_data.gd" id="5_prd"]
+
+[sub_resource type="Resource" id="obj_0"]
+script = ExtResource("3_pod")
+object_id = "globe"
+display_name = "Globe"
+visual_type = "globe_stand"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(55.0, 110.0)
+stage_size = Vector2(500.0, 540.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = false
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 0
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_1"]
+script = ExtResource("3_pod")
+object_id = "leo"
+display_name = "Leo"
+visual_type = "leo_traveler"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(635.0, 175.0)
+stage_size = Vector2(310.0, 410.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 3
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_2"]
+script = ExtResource("3_pod")
+object_id = "rocket"
+display_name = "Rocket"
+visual_type = "rocket"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(90.0, 790.0)
+stage_size = Vector2(300.0, 260.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_3"]
+script = ExtResource("3_pod")
+object_id = "train"
+display_name = "Train"
+visual_type = "train"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(585.0, 790.0)
+stage_size = Vector2(320.0, 250.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_4"]
+script = ExtResource("3_pod")
+object_id = "ship"
+display_name = "Ship"
+visual_type = "ship"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(90.0, 1185.0)
+stage_size = Vector2(310.0, 260.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_5"]
+script = ExtResource("3_pod")
+object_id = "plane"
+display_name = "Plane"
+visual_type = "plane"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(585.0, 1195.0)
+stage_size = Vector2(330.0, 240.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="rule_0"]
+script = ExtResource("5_prd")
+rule_id = "win_leo"
+trigger = 2
+source_id = "leo"
+target_id = "globe"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 0
+result_target_id = ""
+result_value = ""
+feedback_text = ""
+hero_expression = 2
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_1"]
+script = ExtResource("5_prd")
+rule_id = "w_r"
+trigger = 2
+source_id = "rocket"
+target_id = "globe"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Out of fuel for the pole!"
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="rule_2"]
+script = ExtResource("5_prd")
+rule_id = "w_t"
+trigger = 2
+source_id = "train"
+target_id = "globe"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "There are no tracks on the ocean!"
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="rule_3"]
+script = ExtResource("5_prd")
+rule_id = "w_s"
+trigger = 2
+source_id = "ship"
+target_id = "globe"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Too slow! Move Leo directly."
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="rule_4"]
+script = ExtResource("5_prd")
+rule_id = "w_p"
+trigger = 2
+source_id = "plane"
+target_id = "globe"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Flights are grounded! Move Leo instead."
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="rule_5"]
+script = ExtResource("5_prd")
+rule_id = "w_g"
+trigger = 0
+source_id = "globe"
+target_id = ""
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Look at the icy pole on top — bring Leo there!"
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="pdef_main"]
+script = ExtResource("2_pd")
+objects = Array[ExtResource("3_pod")]([SubResource("obj_0"), SubResource("obj_1"), SubResource("obj_2"), SubResource("obj_3"), SubResource("obj_4"), SubResource("obj_5")])
+slots = Array[ExtResource("4_psd")]([])
+rules = Array[ExtResource("5_prd")]([SubResource("rule_0"), SubResource("rule_1"), SubResource("rule_2"), SubResource("rule_3"), SubResource("rule_4"), SubResource("rule_5")])
+solution_mode = 2
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 1
+title = "Shortcut Around the World"
+prompt_text = "Help Leo reach the icy pole right away."
+difficulty = 1
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("All those vehicles take way too long.", "Leo isn't trapped on the floor — you can pick him up!", "Drag Leo straight onto the globe's icy pole!")
+success_feedback = "No ticket needed when you just place him right on the map!"
+reward_coins = 25
+par_time_seconds = 25.0
+chapter_name = "Chapter 1: First Traps"
+puzzle_definition = SubResource("pdef_main")

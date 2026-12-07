@@ -1,0 +1,1428 @@
+[
+  {
+    "id": "r_lat_01",
+    "title": "Dry Above the Collar",
+    "category": "Lateral Thinking",
+    "difficulty": 0,
+    "question": "Maya walked ten blocks through heavy rain without a hat, hood, or umbrella. Her coat got soaked in seconds, yet not a single hair on her head got wet. How?",
+    "correct_answer": "She is bald",
+    "accepted_answers": [
+      "bald",
+      "she was bald",
+      "no hair",
+      "hairless"
+    ],
+    "answer_aliases": [
+      "shaved head",
+      "has no hair",
+      "zero hair",
+      "completely bald"
+    ],
+    "hints": [
+      "Her coat got wet, so she was out in the rain.",
+      "Why would not a single hair get wet?",
+      "She has no hair on her head at all."
+    ],
+    "explanation": "Maya was still in the rain, but she is completely bald. Since she has zero hair on her head, no hair could get wet!",
+    "missed_clue": "You assumed Maya has hair on her head.",
+    "reward_coins": 35,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_lat_02",
+    "title": "The Still Locomotive",
+    "category": "Lateral Thinking",
+    "difficulty": 0,
+    "question": "An electric train is moving north at 90 km/h. A strong wind blows east at 30 km/h. Which way does the train's smoke blow?",
+    "correct_answer": "No direction (no smoke)",
+    "accepted_answers": [
+      "no smoke",
+      "none",
+      "no direction",
+      "electric train has no smoke",
+      "nowhere",
+      "neither"
+    ],
+    "answer_aliases": [
+      "zero smoke",
+      "doesnt emit smoke",
+      "does not produce smoke",
+      "nowhere",
+      "neither"
+    ],
+    "hints": [
+      "Check what kind of train it is before guessing a direction.",
+      "Read the second word of the riddle carefully.",
+      "Electric trains do not burn coal or make any smoke."
+    ],
+    "explanation": "Electric trains run on electricity, not coal or wood. Since they make no smoke at all, no smoke blows in any direction.",
+    "missed_clue": "You pictured an old steam train instead of an electric train.",
+    "reward_coins": 35,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_lat_03",
+    "title": "Midnight Sunlight",
+    "category": "Lateral Thinking",
+    "difficulty": 1,
+    "question": "Mira goes outside before noon on a bright, sunny Sunday. Half an hour later, she is sitting in total darkness under the open sky, without going inside or wearing a blindfold. Why?",
+    "correct_answer": "Solar eclipse",
+    "accepted_answers": [
+      "eclipse",
+      "solar eclipse",
+      "total solar eclipse",
+      "the moon blocked the sun"
+    ],
+    "answer_aliases": [
+      "total eclipse",
+      "moon blocked sun",
+      "moon covered the sun"
+    ],
+    "hints": [
+      "She is still outside under the open sky, and there are no clouds.",
+      "What event in the sky turns bright noon sunlight dark for a few minutes?",
+      "The Moon moved directly in front of the Sun."
+    ],
+    "explanation": "Mira saw a total solar eclipse. Even at noon under an open sky, the Moon blocked the Sun and made it dark outside.",
+    "missed_clue": "You assumed darkness outdoors can only happen at night.",
+    "reward_coins": 45,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_lat_04",
+    "title": "Socks in the Dark",
+    "category": "Lateral Thinking",
+    "difficulty": 1,
+    "question": "During a power cut, Arjun reaches into a dark drawer holding 14 black socks and 14 white socks mixed together. How many socks must he pull out to be sure he has a matching pair of any color?",
+    "correct_answer": "3",
+    "accepted_answers": [
+      "3",
+      "three",
+      "3 socks",
+      "three socks"
+    ],
+    "answer_aliases": [
+      "only 3",
+      "pull 3",
+      "take 3"
+    ],
+    "hints": [
+      "He does not need black socks. Any two matching socks count!",
+      "What if the first two socks are one black and one white?",
+      "Since there are only two colors, the 3rd sock must match one of the first two."
+    ],
+    "explanation": "There are only two colors in the drawer. Even if the first two socks are different colors, the 3rd sock will always match one of them.",
+    "missed_clue": "You thought he needed a black pair instead of any matching pair.",
+    "reward_coins": 45,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_lat_05",
+    "title": "Two-Way Tollgate",
+    "category": "Lateral Thinking",
+    "difficulty": 2,
+    "question": "A tunnel guard charges every car ₹50 to enter, with zero free rides. Yet a taxi enters the tunnel from one side, passes all the way through, and pays nothing. How?",
+    "correct_answer": "On a flatbed tow truck",
+    "accepted_answers": [
+      "on a truck",
+      "flatbed truck",
+      "tow truck",
+      "carried by truck",
+      "on a flatbed",
+      "towed"
+    ],
+    "answer_aliases": [
+      "towed",
+      "on a tow truck",
+      "aboard a truck",
+      "not driven",
+      "flatbed"
+    ],
+    "hints": [
+      "Think about how the taxi moved through the tunnel.",
+      "Was the taxi driving on its own wheels?",
+      "The taxi was riding on the back of a tow truck, and the truck driver paid the ₹50."
+    ],
+    "explanation": "The taxi was broken down and carried on a tow truck. Only one vehicle drove on the road, so the truck driver paid the ₹50 fee.",
+    "missed_clue": "You assumed the taxi drove into the tunnel on its own.",
+    "reward_coins": 60,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_lat_06",
+    "title": "The Unhurried Watchmaker",
+    "category": "Lateral Thinking",
+    "difficulty": 3,
+    "question": "Farhan has two wall clocks. One clock has stopped completely. The other clock loses one minute every day. Over one year, which clock shows the exact right time more often?",
+    "correct_answer": "The stopped clock",
+    "accepted_answers": [
+      "stopped clock",
+      "broken clock",
+      "first clock",
+      "stopped"
+    ],
+    "answer_aliases": [
+      "the one that stopped",
+      "broken one",
+      "dead clock"
+    ],
+    "hints": [
+      "A normal clock face repeats every 12 hours, which is 720 minutes.",
+      "The slow clock loses 1 minute a day, so it takes 720 days just to match true time once!",
+      "A stopped clock matches the exact right time twice every single day (730 times a year)."
+    ],
+    "explanation": "A stopped 12-hour clock shows the exact right time twice a day, or 730 times a year. The slow clock drifts behind and takes almost two years to catch back up once.",
+    "missed_clue": "You assumed a moving clock stays more accurate than a stopped one.",
+    "reward_coins": 80,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_log_01",
+    "title": "The Three Sealed Jars",
+    "category": "Logical Deduction",
+    "difficulty": 0,
+    "question": "You have three closed jars labeled Pepper, Turmeric, and Mixed. Every single label is wrong! You can taste just one grain from one jar. Which jar should you taste from to fix all three labels?",
+    "correct_answer": "Mixed",
+    "accepted_answers": [
+      "mixed",
+      "jar labeled mixed",
+      "the mixed jar"
+    ],
+    "answer_aliases": [
+      "mixed jar",
+      "from mixed"
+    ],
+    "hints": [
+      "Since every label is wrong, the jar labeled Mixed cannot hold a mix.",
+      "Suppose you taste the Mixed jar and it tastes like Pepper. Then that jar is pure Pepper.",
+      "Once you know that jar, the jar labeled Turmeric cannot be Turmeric or Pepper, so it must be Mixed!"
+    ],
+    "explanation": "Always pick the jar labeled Mixed. Since its label is wrong, it must hold only Pepper or only Turmeric. Once you taste what it is, the other two wrong labels fall right into place.",
+    "missed_clue": "You did not use the fact that the Mixed jar cannot hold a mix.",
+    "reward_coins": 35,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_log_02",
+    "title": "The Podium Swap",
+    "category": "Logical Deduction",
+    "difficulty": 0,
+    "question": "Near the end of a race, Dev passes the runner in 2nd place just before the finish line. Nobody passes him back. What place does Dev finish in?",
+    "correct_answer": "2nd",
+    "accepted_answers": [
+      "2nd",
+      "second",
+      "2",
+      "second place"
+    ],
+    "answer_aliases": [
+      "2nd place",
+      "two",
+      "number 2"
+    ],
+    "hints": [
+      "Picture where Dev was right before he passed 2nd place.",
+      "He was in 3rd place behind 1st and 2nd.",
+      "When you pass the person in 2nd place, you take their spot in 2nd!"
+    ],
+    "explanation": "Dev took the spot of the runner he passed, which puts him in 2nd place. The runner in 1st place is still ahead of him.",
+    "missed_clue": "You guessed passing 2nd puts you in 1st place.",
+    "reward_coins": 35,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_log_03",
+    "title": "The Knight's Fork Question",
+    "category": "Logical Deduction",
+    "difficulty": 1,
+    "question": "Two paths sit ahead: one is safe, and one is a trap. Guard P always tells the truth, and Guard Q always lies, but you do not know who is who. You point left and ask one guard: 'Would the OTHER guard say the left path is safe?' The guard says YES. Which path should you take?",
+    "correct_answer": "Right path",
+    "accepted_answers": [
+      "right",
+      "right path",
+      "go right",
+      "the right path"
+    ],
+    "answer_aliases": [
+      "take right",
+      "other path",
+      "turn right"
+    ],
+    "hints": [
+      "Suppose the left path is safe. Truth Guard P knows Q would lie and say NO, so P answers NO.",
+      "Suppose the left path is safe and you ask Liar Q. P would say YES, so Q lies and says NO!",
+      "When the left path is safe, BOTH guards say NO. So hearing YES means left is a trap!"
+    ],
+    "explanation": "No matter which guard you ask, the answer passes through one truth-teller and one liar, so the true answer always gets flipped once. Hearing YES means left is unsafe, so take the right path!",
+    "missed_clue": "Both combinations (Truth + Lie and Lie + Truth) flip the answer once.",
+    "reward_coins": 45,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_log_04",
+    "title": "The Silent Witness",
+    "category": "Logical Deduction",
+    "difficulty": 2,
+    "question": "Asha, Kabir, and Nisha broke a vase. Only ONE of them is telling the truth:\n• Asha: 'I did not break it.'\n• Kabir: 'Asha broke it.'\n• Nisha: 'I did not break it.'\nWho actually broke the vase?",
+    "correct_answer": "Nisha",
+    "accepted_answers": [
+      "nisha"
+    ],
+    "answer_aliases": [
+      "it was nisha",
+      "nisha broke it"
+    ],
+    "hints": [
+      "Asha and Kabir say the exact opposite of each other, so one of those two must be telling the truth.",
+      "Since only one person tells the truth, Nisha must be lying.",
+      "If Nisha lied when she said 'I did not break it', then Nisha broke the vase!"
+    ],
+    "explanation": "Asha and Kabir cannot both be lying, so one of them is the truth-teller. That forces Nisha's statement to be a lie, which means Nisha broke the vase.",
+    "missed_clue": "You tested every person one by one instead of noticing Asha and Kabir say opposite things.",
+    "reward_coins": 60,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_log_05",
+    "title": "The Locked Mailbox",
+    "category": "Logical Deduction",
+    "difficulty": 3,
+    "question": "Sam wants to mail a ring to Tara using a delivery worker who opens any unlocked box. Sam has a box and his own padlock with a key. Tara has her own separate padlock with a key, and they do not share keys. How can Tara safely receive and open the box?",
+    "correct_answer": "Double lock then unlock",
+    "accepted_answers": [
+      "lock twice",
+      "double lock",
+      "put her own lock on it",
+      "two locks",
+      "use both locks"
+    ],
+    "answer_aliases": [
+      "send locked add taras lock send back",
+      "tara locks it and sends it back"
+    ],
+    "hints": [
+      "They do not have to send the box only once.",
+      "First, Sam locks the box with his padlock and mails it to Tara. What can Tara do before mailing it back?",
+      "Tara adds her own padlock (now there are two locks!) and mails it back. Sam removes his lock and mails it again so Tara opens hers!"
+    ],
+    "explanation": "Sam mails the box locked with his lock. Tara adds her own lock too and sends it back. Sam removes his lock and mails it one last time, so Tara opens her own lock safely.",
+    "missed_clue": "You assumed the locked box could only be mailed one way.",
+    "reward_coins": 80,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_log_06",
+    "title": "The 100-Locker Inspection",
+    "category": "Logical Deduction",
+    "difficulty": 3,
+    "question": "A school hall has 100 closed lockers numbered 1 to 100. Student 1 opens every locker. Student 2 flips every 2nd locker (2, 4, 6...). Student 3 flips every 3rd locker (3, 6, 9...), continuing up to Student 100. How many lockers stay open at the end?",
+    "correct_answer": "10",
+    "accepted_answers": [
+      "10",
+      "ten",
+      "10 lockers"
+    ],
+    "answer_aliases": [
+      "ten lockers",
+      "only 10"
+    ],
+    "hints": [
+      "A locker stays open only if it gets flipped an odd number of times.",
+      "Locker N is flipped by every number that divides N evenly. Most divisors come in pairs.",
+      "Which numbers have an odd number of divisors? Think of square numbers like 1, 4, 9, 16..."
+    ],
+    "explanation": "Most numbers have pairs of factors (like 2 and 6 for 12), so they get flipped back closed. Only square numbers (1, 4, 9, 16, 25, 36, 49, 64, 81, 100) have an unpaired factor, leaving 10 lockers open.",
+    "missed_clue": "Only square numbers have an odd number of factors.",
+    "reward_coins": 80,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_mys_01",
+    "title": "The Unsent Telegram",
+    "category": "Mystery Riddles",
+    "difficulty": 0,
+    "question": "Every night, a lighthouse keeper climbs the stairs, checks his room, turns one switch off, and goes to bed. The next morning, he reads the news and feels terrible. Why?",
+    "correct_answer": "He turned off the lighthouse beam",
+    "accepted_answers": [
+      "turned off the light",
+      "switched off the lighthouse",
+      "turned off the beacon"
+    ],
+    "answer_aliases": [
+      "turned the lighthouse off",
+      "ships crashed",
+      "caused a shipwreck",
+      "turned off lighthouse light"
+    ],
+    "hints": [
+      "Think about what his job is at a lighthouse.",
+      "Ships at sea depend on the lighthouse light to avoid rocks in the dark.",
+      "He turned off the main lighthouse beam by mistake!"
+    ],
+    "explanation": "He turned off the main lighthouse light before sleeping. Without the warning beam, ships near the coast could not see the rocks in the dark.",
+    "missed_clue": "You thought he only turned off his bedroom lamp.",
+    "reward_coins": 35,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_mys_02",
+    "title": "The Frozen Alibi",
+    "category": "Mystery Riddles",
+    "difficulty": 1,
+    "question": "Police find a locked empty room with no chair, ladder, or furniture at all—just a puddle of water on the floor beneath a high ceiling beam where someone hung a rope. How did they reach that high?",
+    "correct_answer": "He stood on ice",
+    "accepted_answers": [
+      "ice",
+      "ice block",
+      "block of ice"
+    ],
+    "answer_aliases": [
+      "melted ice",
+      "stood on an ice block",
+      "ice melted"
+    ],
+    "hints": [
+      "Look at the one clue left on the floor: the puddle of water.",
+      "What solid thing can you stand on that turns into water later?",
+      "They stood on a big block of ice that melted into the puddle!"
+    ],
+    "explanation": "They stood on a tall block of ice. Once the room warmed up, the ice melted away and left only a puddle of water.",
+    "missed_clue": "You looked for missing furniture instead of realizing the puddle used to be solid ice.",
+    "reward_coins": 45,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_mys_03",
+    "title": "Two Glasses of Lemonade",
+    "category": "Mystery Riddles",
+    "difficulty": 1,
+    "question": "Viktor and Priya order two glasses of iced lemonade from the exact same pitcher. Priya drinks hers fast in thirty seconds. Viktor sips his slowly over an hour. Soon after, Viktor gets poisoned, while Priya feels completely fine. Why?",
+    "correct_answer": "The poison was in the ice",
+    "accepted_answers": [
+      "ice",
+      "in the ice",
+      "poisoned ice",
+      "ice cubes"
+    ],
+    "answer_aliases": [
+      "poison in ice cubes",
+      "ice melted",
+      "the ice cubes"
+    ],
+    "hints": [
+      "Notice the difference in time: 30 seconds vs 1 hour.",
+      "What solid part of the drink slowly changes into liquid over an hour?",
+      "The poison was inside the ice cubes. Priya finished before they melted!"
+    ],
+    "explanation": "The poison was frozen inside the ice cubes. Priya drank hers before the ice melted, while Viktor's ice melted into his drink over the hour.",
+    "missed_clue": "You forgot that ice melts slowly over time.",
+    "reward_coins": 45,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_mys_04",
+    "title": "The One-Way Flight",
+    "category": "Mystery Riddles",
+    "difficulty": 2,
+    "question": "A suspect claims his partner vanished during an island vacation flight, and says he is flying home alone that night. A detective looks at one receipt in the suspect's wallet and arrests him right away. What did the receipt show?",
+    "correct_answer": "One-way plane ticket for his partner",
+    "accepted_answers": [
+      "one way ticket",
+      "one-way ticket",
+      "single ticket for partner"
+    ],
+    "answer_aliases": [
+      "bought one way ticket",
+      "only bought one return",
+      "two tickets out one back"
+    ],
+    "hints": [
+      "Look at the flight tickets he bought before the trip even started.",
+      "Why would someone planning a round trip buy a different kind of ticket for their partner?",
+      "He bought a round-trip ticket for himself, and a one-way ticket for his partner!"
+    ],
+    "explanation": "He had a return ticket only for himself and a one-way ticket for his partner, proving he never planned for his partner to fly home.",
+    "missed_clue": "He never bought a return flight for his partner.",
+    "reward_coins": 60,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_mys_05",
+    "title": "The Forged Diary",
+    "category": "Mystery Riddles",
+    "difficulty": 2,
+    "question": "An art seller claims a sketchbook was signed and dated '1514 BC' by a painter long ago. An expert sees the date and knows right away it is fake. How?",
+    "correct_answer": "Nobody used BC before Christ was born",
+    "accepted_answers": [
+      "bc",
+      "before christ",
+      "nobody wrote bc",
+      "bc didnt exist"
+    ],
+    "answer_aliases": [
+      "people didnt write bc",
+      "bc wasnt invented",
+      "coin dated bc"
+    ],
+    "hints": [
+      "Look closely at the letters 'BC' in the date '1514 BC'.",
+      "Think about what 'BC' means: Before Christ.",
+      "No one living back then could know how many years remained until Year 1 AD!"
+    ],
+    "explanation": "People living before Year 1 could not count down years using 'BC' before it happened. Only someone writing centuries later would use 'BC'.",
+    "missed_clue": "Nobody living in BC times knew how many years away AD was.",
+    "reward_coins": 60,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_mys_06",
+    "title": "The Asymmetric Twins",
+    "category": "Mystery Riddles",
+    "difficulty": 3,
+    "question": "Rohan and Zoya were born on the exact same day of the exact same year to the same parents, ten minutes apart. Yet both truthfully say they are NOT twins. How?",
+    "correct_answer": "They are triplets",
+    "accepted_answers": [
+      "triplets",
+      "triplet",
+      "part of triplets",
+      "quadruplets"
+    ],
+    "answer_aliases": [
+      "there is a third sibling",
+      "three born",
+      "they are two of triplets"
+    ],
+    "hints": [
+      "Nothing about adoption or different parents—they really were born together.",
+      "Think about how many babies could have been born at the same time.",
+      "What do you call two babies from a set of three born together?"
+    ],
+    "explanation": "They are two of a set of triplets (or quadruplets). A third baby was born right alongside them!",
+    "missed_clue": "You assumed only two babies were born together.",
+    "reward_coins": 80,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_pat_01",
+    "title": "The Spelling Ladder",
+    "category": "Pattern & Sequence",
+    "difficulty": 0,
+    "question": "What single capital letter comes next in this sequence?\nO, T, T, F, F, S, S, ?",
+    "correct_answer": "E",
+    "accepted_answers": [
+      "e",
+      "letter e"
+    ],
+    "answer_aliases": [
+      "the letter e"
+    ],
+    "hints": [
+      "Do not try adding or skipping letters in the alphabet.",
+      "Try counting out loud: One, Two, Three, Four...",
+      "One, Two, Three, Four, Five, Six, Seven... what word comes next?"
+    ],
+    "explanation": "Each letter is the first letter of a counting number: One, Two, Three, Four, Five, Six, Seven, Eight -> E.",
+    "missed_clue": "You looked for an alphabet pattern instead of counting words.",
+    "reward_coins": 35,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_pat_02",
+    "title": "The Shrinking Echo",
+    "category": "Pattern & Sequence",
+    "difficulty": 0,
+    "question": "Each line describes the line before it. What 6-digit number comes next?\n1\n11\n21\n1211\n111221\n?",
+    "correct_answer": "312211",
+    "accepted_answers": [
+      "312211",
+      "31 22 11"
+    ],
+    "answer_aliases": [
+      "three one two two one one"
+    ],
+    "hints": [
+      "Line 2 ('11') describes Line 1 ('1'): it says 'one 1'.",
+      "Read Line 5 ('111221') in groups from left to right: 111, then 22, then 1.",
+      "Say each group out loud: 'three 1s, two 2s, one 1', and write those numbers together."
+    ],
+    "explanation": "Reading '111221' out loud gives three 1s ('31'), two 2s ('22'), and one 1 ('11'), making 312211.",
+    "missed_clue": "This pattern describes how each number looks when read aloud, not math.",
+    "reward_coins": 35,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_pat_03",
+    "title": "Alphabet Geometry",
+    "category": "Pattern & Sequence",
+    "difficulty": 1,
+    "question": "Letters A, E, F, H, I, K, L sit on the TOP shelf. Letters B, C, D, G, J, O, P sit on the BOTTOM shelf. Where does the letter Z go?",
+    "correct_answer": "Top shelf",
+    "accepted_answers": [
+      "top",
+      "top shelf"
+    ],
+    "answer_aliases": [
+      "straight lines",
+      "top"
+    ],
+    "hints": [
+      "It is not about vowels or consonants.",
+      "Look closely at the shape of every capital letter.",
+      "Every top-shelf letter is drawn using only straight lines. Does Z have any curves?"
+    ],
+    "explanation": "All top-shelf letters are drawn with only straight lines, while bottom-shelf letters have curves. Z has only straight lines, so it goes on the top shelf.",
+    "missed_clue": "Look at whether the letters are drawn with straight lines or curves.",
+    "reward_coins": 45,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_pat_04",
+    "title": "Calendar Shift",
+    "category": "Pattern & Sequence",
+    "difficulty": 2,
+    "question": "What single capital letter comes next in this sequence?\nJ, F, M, A, M, J, J, A, ?",
+    "correct_answer": "S",
+    "accepted_answers": [
+      "s",
+      "letter s",
+      "september"
+    ],
+    "answer_aliases": [
+      "sep",
+      "letter s"
+    ],
+    "hints": [
+      "Count how many letters are listed: eight so far, looking for the ninth.",
+      "Say the months of the year starting from the beginning: January, February, March...",
+      "Right after August comes September -> S!"
+    ],
+    "explanation": "These are the first letters of the months of the year: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, September -> S.",
+    "missed_clue": "These letters are the months of the year in order.",
+    "reward_coins": 60,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_pat_05",
+    "title": "The Prime Gap Trap",
+    "category": "Pattern & Sequence",
+    "difficulty": 3,
+    "question": "Find the next number in this pattern:\n2, 3, 5, 9, 17, 33, ?",
+    "correct_answer": "65",
+    "accepted_answers": [
+      "65",
+      "sixty five",
+      "sixty-five"
+    ],
+    "answer_aliases": [
+      "33+32",
+      "2x-1"
+    ],
+    "hints": [
+      "Look at how much each number jumps: +1, +2, +4, +8, +16...",
+      "Each jump doubles from the one before it.",
+      "The next jump is +32, so add 33 + 32."
+    ],
+    "explanation": "Each gap doubles (+1, +2, +4, +8, +16, +32). Adding 32 to 33 gives 65.",
+    "missed_clue": "2, 3, 5 look like prime numbers at first, until 9 breaks that guess.",
+    "reward_coins": 80,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_pat_06",
+    "title": "Clockwork Mirror",
+    "category": "Pattern & Sequence",
+    "difficulty": 3,
+    "question": "A 24-hour digital clock shows times that read the same forwards and backwards, like 12:21. What is the very next time like that after 23:32?",
+    "correct_answer": "00:00",
+    "accepted_answers": [
+      "00:00",
+      "0000",
+      "midnight",
+      "0:00"
+    ],
+    "answer_aliases": [
+      "24:00",
+      "00 00",
+      "zero zero zero zero"
+    ],
+    "hints": [
+      "Between 23:32 and midnight, there are only 28 minutes left.",
+      "No time from 23:33 to 23:59 matches '23' backwards (which needs minutes '32').",
+      "What 4-digit time appears on a 24-hour clock right after 23:59?"
+    ],
+    "explanation": "After 23:32, no other 23:xx time reads the same both ways. Twenty-eight minutes later, the clock turns to 00:00, which reads 00:00 forwards and backwards.",
+    "missed_clue": "Remember that a 24-hour clock rolls over to 00:00 at midnight.",
+    "reward_coins": 80,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_trk_01",
+    "title": "The Month Count",
+    "category": "Trick Questions",
+    "difficulty": 0,
+    "question": "Some months have 31 days and others have 30. How many months in a leap year have 28 days?",
+    "correct_answer": "12",
+    "accepted_answers": [
+      "12",
+      "twelve",
+      "all 12",
+      "all"
+    ],
+    "answer_aliases": [
+      "all twelve",
+      "every month",
+      "12 months"
+    ],
+    "hints": [
+      "Read the wording carefully: does it say 'ONLY 28 days'?",
+      "Does a 31-day month also reach a 28th day?",
+      "Every single month has at least 28 days!"
+    ],
+    "explanation": "All 12 months have at least 28 days, even in a leap year when February has 29.",
+    "missed_clue": "You read 'have 28 days' as 'have ONLY 28 days'.",
+    "reward_coins": 35,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_trk_02",
+    "title": "The Heavy Kilo",
+    "category": "Trick Questions",
+    "difficulty": 0,
+    "question": "One big box holds 5 kg of feathers, and a small tin holds 5 kg of lead. Which one is lighter?",
+    "correct_answer": "Neither (same mass)",
+    "accepted_answers": [
+      "neither",
+      "equal",
+      "same",
+      "both same",
+      "same mass",
+      "none"
+    ],
+    "answer_aliases": [
+      "they weigh the same",
+      "equal mass",
+      "both 5 kg"
+    ],
+    "hints": [
+      "Think about weight, not size.",
+      "The box of feathers is huge, while the tin of lead is tiny—but look at the numbers.",
+      "5 kg and 5 kg weigh the exact same!"
+    ],
+    "explanation": "Neither is lighter! Both weigh 5 kg. The feathers simply take up much more space.",
+    "missed_clue": "You compared how heavy the materials feel instead of their actual weight (5 kg each).",
+    "reward_coins": 35,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_trk_03",
+    "title": "The Solo Pilot",
+    "category": "Trick Questions",
+    "difficulty": 1,
+    "question": "An airplane loses power and crashes right on the border between India and Nepal. In which country should the surviving passengers be buried?",
+    "correct_answer": "You don't bury survivors",
+    "accepted_answers": [
+      "dont bury survivors",
+      "nowhere",
+      "none",
+      "they are alive",
+      "survivors"
+    ],
+    "answer_aliases": [
+      "nobody buries survivors",
+      "neither",
+      "they survived",
+      "not buried"
+    ],
+    "hints": [
+      "Forget the border and read the last three words carefully.",
+      "Read: '...should the SURVIVING passengers be buried?'",
+      "Survivors are alive—you never bury people who survived!"
+    ],
+    "explanation": "You do not bury surviving passengers anywhere, because they are alive!",
+    "missed_clue": "You focused on the border and missed the word 'surviving'.",
+    "reward_coins": 45,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_trk_04",
+    "title": "The Half-Dug Trench",
+    "category": "Trick Questions",
+    "difficulty": 1,
+    "question": "Two workers take 2 hours to dig a hole 2 meters long, 1 meter wide, and 1 meter deep. How much dirt is inside a hole twice that wide?",
+    "correct_answer": "None (0)",
+    "accepted_answers": [
+      "0",
+      "zero",
+      "none",
+      "no dirt"
+    ],
+    "answer_aliases": [
+      "nothing",
+      "empty",
+      "zero dirt"
+    ],
+    "hints": [
+      "Forget the workers and measurements. Think about what a hole is.",
+      "If all the dirt was dug out to make a hole, what is left inside?",
+      "A hole is empty space—there is no dirt inside a hole!"
+    ],
+    "explanation": "There is zero dirt inside any hole. Any dirt still there has not been dug out yet!",
+    "missed_clue": "You started multiplying the numbers instead of picturing an empty hole.",
+    "reward_coins": 45,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_trk_05",
+    "title": "The Late Night Pill",
+    "category": "Trick Questions",
+    "difficulty": 2,
+    "question": "A doctor gives Leo 4 vitamin pills and tells him to take one every 30 minutes starting right now. How many minutes pass from the 1st pill to the 4th pill?",
+    "correct_answer": "90",
+    "accepted_answers": [
+      "90",
+      "90 minutes",
+      "1.5 hours",
+      "ninety"
+    ],
+    "answer_aliases": [
+      "one and a half hours",
+      "90 mins"
+    ],
+    "hints": [
+      "Count the waiting times between pills, not the number of pills.",
+      "Pill 1 is at 0 minutes, and Pill 2 is at 30 minutes.",
+      "There are only 3 gaps between 4 pills: 3 × 30 = 90 minutes."
+    ],
+    "explanation": "Leo takes Pill 1 at 0 min, Pill 2 at 30 min, Pill 3 at 60 min, and Pill 4 at 90 min. Four pills only have three 30-minute gaps between them.",
+    "missed_clue": "You multiplied 4 pills × 30 minutes instead of counting the 3 gaps.",
+    "reward_coins": 60,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_trk_06",
+    "title": "The Reversed Age",
+    "category": "Trick Questions",
+    "difficulty": 3,
+    "question": "Four years ago, Vikram was twice as old as Ananya. Today, Ananya is 18. How old is Vikram right now?",
+    "correct_answer": "32",
+    "accepted_answers": [
+      "32",
+      "thirty two",
+      "thirty-two"
+    ],
+    "answer_aliases": [
+      "vikram is 32"
+    ],
+    "hints": [
+      "First find how old Ananya was 4 years ago.",
+      "Four years ago, Ananya was 18 − 4 = 14, so Vikram was twice 14 = 28.",
+      "Now add 4 years to bring Vikram to today: 28 + 4 = 32."
+    ],
+    "explanation": "Four years ago Ananya was 14, making Vikram 28. Adding 4 years to reach today makes Vikram 32.",
+    "missed_clue": "Make sure you double Ananya's age from 4 years ago (14), not her age today (18).",
+    "reward_coins": 80,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_imp_01",
+    "title": "The Unbroken Fall",
+    "category": "Impossible Situations",
+    "difficulty": 0,
+    "question": "Sana holds a raw egg two meters above a bare concrete floor and drops it. The egg falls 1.5 meters straight down without hitting anything or cracking. How?",
+    "correct_answer": "It hasn't hit the concrete yet",
+    "accepted_answers": [
+      "hasnt hit the ground",
+      "still falling",
+      "concrete is 2 meters below"
+    ],
+    "answer_aliases": [
+      "only fell 1.5 meters",
+      "0.5 meters left",
+      "still in midair",
+      "midair"
+    ],
+    "hints": [
+      "Compare the height she dropped it from (2 meters) to how far it fell (1.5 meters).",
+      "Nothing caught the egg—it simply had not fallen far enough yet.",
+      "After falling 1.5 m from 2 m high, the egg is still 0.5 meters above the floor!"
+    ],
+    "explanation": "The concrete floor is 2 meters below her hand, so after falling 1.5 meters the egg is still in midair and has not hit the floor yet.",
+    "missed_clue": "You assumed the egg had already reached the ground.",
+    "reward_coins": 35,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_imp_02",
+    "title": "Five Wins Each",
+    "category": "Impossible Situations",
+    "difficulty": 1,
+    "question": "Two chess masters sit across from each other and play five complete games with zero ties. When they finish, both players have 5 wins and 0 losses. How?",
+    "correct_answer": "They didn't play each other",
+    "accepted_answers": [
+      "didnt play each other",
+      "different opponents",
+      "played other people"
+    ],
+    "answer_aliases": [
+      "not against each other",
+      "separate opponents",
+      "other players"
+    ],
+    "hints": [
+      "Read carefully: did it say they played against each other?",
+      "Sitting across a table does not mean playing the same match!",
+      "Each player played and won 5 games against other people."
+    ],
+    "explanation": "They did not play each other. Each chess master played and won five games against different opponents.",
+    "missed_clue": "You assumed sitting across from each other meant they played against each other.",
+    "reward_coins": 45,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_imp_03",
+    "title": "The Sky Terrace Window",
+    "category": "Impossible Situations",
+    "difficulty": 2,
+    "question": "Reema stands on the 25th floor of a hotel, calmly steps straight out of an open full-length window with no parachute or rope, lands safely on stone, and walks away. How?",
+    "correct_answer": "She stepped onto a rooftop terrace / balcony",
+    "accepted_answers": [
+      "balcony",
+      "terrace",
+      "rooftop",
+      "patio",
+      "ledge"
+    ],
+    "answer_aliases": [
+      "sky terrace",
+      "stepped onto a terrace",
+      "stepped on balcony"
+    ],
+    "hints": [
+      "Not every window opens to empty air.",
+      "What can be built right outside a large hotel window on the 25th floor?",
+      "She stepped outside onto a balcony or stone terrace!"
+    ],
+    "explanation": "She stepped out onto a balcony or rooftop terrace right outside the 25th-floor window.",
+    "missed_clue": "You assumed an open 25th-floor window always has a sheer drop outside.",
+    "reward_coins": 60,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_imp_04",
+    "title": "A Dry Dive",
+    "category": "Impossible Situations",
+    "difficulty": 2,
+    "question": "Four divers jump headfirst off a board into an outdoor swimming pool, yet not one of them gets a single drop of water in their hair. Why?",
+    "correct_answer": "The pool was empty",
+    "accepted_answers": [
+      "empty",
+      "no water",
+      "pool was empty",
+      "drained"
+    ],
+    "answer_aliases": [
+      "drained pool",
+      "dry pool",
+      "zero water",
+      "foam pit"
+    ],
+    "hints": [
+      "Forget swim caps. Think about the pool itself.",
+      "Why would jumping into a swimming pool keep your hair completely dry?",
+      "The pool was empty (with no water in it)!"
+    ],
+    "explanation": "The swimming pool was completely empty and had no water in it.",
+    "missed_clue": "You assumed a swimming pool always has water inside.",
+    "reward_coins": 60,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_imp_05",
+    "title": "The Backward Bus",
+    "category": "Impossible Situations",
+    "difficulty": 3,
+    "question": "A bus driver goes the wrong way down a one-way street, walks past two Stop signs, and waves right at a police officer—yet gets no ticket. Why?",
+    "correct_answer": "He was walking, not driving",
+    "accepted_answers": [
+      "walking",
+      "he was on foot",
+      "not driving",
+      "wasnt driving the bus"
+    ],
+    "answer_aliases": [
+      "walking on foot",
+      "bus driver was walking"
+    ],
+    "hints": [
+      "Check what the bus driver is actually doing.",
+      "Look for any mention of driving a bus!",
+      "He was walking on foot, not driving his bus!"
+    ],
+    "explanation": "He was walking on foot on the sidewalk, not driving his bus. Traffic signs for cars do not stop pedestrians.",
+    "missed_clue": "Seeing 'bus driver' made you picture him driving a bus.",
+    "reward_coins": 80,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_imp_06",
+    "title": "Three Days Without Sleep",
+    "category": "Impossible Situations",
+    "difficulty": 3,
+    "question": "Captain Elena sailed at sea for four days and never once slept at night, yet she was well rested and had plenty of sleep. How?",
+    "correct_answer": "She slept during the day",
+    "accepted_answers": [
+      "slept during the day",
+      "slept in the day",
+      "daytime",
+      "nights vs days"
+    ],
+    "answer_aliases": [
+      "she slept by day",
+      "napped during daylight",
+      "slept in daytime"
+    ],
+    "hints": [
+      "Notice the words: she never slept AT NIGHT.",
+      "When else can a ship captain get a full night's rest?",
+      "She worked the night watch and slept during the day!"
+    ],
+    "explanation": "Elena worked at night and slept peacefully during the daytime.",
+    "missed_clue": "You thought 'not sleeping at night' meant 'not sleeping at all'.",
+    "reward_coins": 80,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_mat_01",
+    "title": "The Lillypad Illusion",
+    "category": "Mathematical Reasoning",
+    "difficulty": 0,
+    "question": "A patch of water lilies on a pond doubles in size every day. If it takes 36 days to cover the whole pond, on which day did it cover half the pond?",
+    "correct_answer": "35",
+    "accepted_answers": [
+      "35",
+      "day 35",
+      "thirty five",
+      "thirty-five"
+    ],
+    "answer_aliases": [
+      "35th day",
+      "day thirty five"
+    ],
+    "hints": [
+      "Work backwards one day from Day 36 instead of starting at Day 1.",
+      "Remember that the patch doubles in size each day.",
+      "If the pond is full on Day 36, one day earlier (Day 35) it had to be half full!"
+    ],
+    "explanation": "Since the patch doubles every day, working backwards one day from a full pond on Day 36 means it was half full on Day 35.",
+    "missed_clue": "Do not divide 36 in half. Work backwards by one doubling step.",
+    "reward_coins": 35,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_mat_02",
+    "title": "The Split Pencil Bill",
+    "category": "Mathematical Reasoning",
+    "difficulty": 1,
+    "question": "A notebook and a pen together cost ₹110. The notebook costs ₹100 more than the pen. How many rupees does the pen cost?",
+    "correct_answer": "5",
+    "accepted_answers": [
+      "5",
+      "five",
+      "rs 5",
+      "5 rupees"
+    ],
+    "answer_aliases": [
+      "five rupees",
+      "5 rs"
+    ],
+    "hints": [
+      "Watch out: if the pen cost ₹10, then the notebook would cost ₹10 + ₹100 = ₹110, making ₹120 total!",
+      "Try a smaller number for the pen so that pen + (pen + 100) equals 110.",
+      "₹5 + ₹105 = ₹110, and ₹105 is ₹100 more than ₹5!"
+    ],
+    "explanation": "The pen costs ₹5 and the notebook costs ₹105. Together they cost ₹110, and ₹105 is ₹100 more than ₹5.",
+    "missed_clue": "Subtracting 110 − 100 = 10 leaves a difference of only ₹90, not ₹100.",
+    "reward_coins": 45,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_mat_03",
+    "title": "Average Speed Trap",
+    "category": "Mathematical Reasoning",
+    "difficulty": 2,
+    "question": "A cyclist rides uphill 30 km at 10 km/h, then rides back down the same 30 km road at 30 km/h. What is her average speed in km/h for the whole trip?",
+    "correct_answer": "15",
+    "accepted_answers": [
+      "15",
+      "15 km/h",
+      "fifteen"
+    ],
+    "answer_aliases": [
+      "15 kmph",
+      "fifteen km/h"
+    ],
+    "hints": [
+      "Be careful: average speed is Total Distance ÷ Total Time, NOT (10 + 30) ÷ 2.",
+      "Going up 30 km at 10 km/h takes 3 hours. Coming down 30 km at 30 km/h takes 1 hour.",
+      "Total distance is 60 km and total time is 4 hours -> 60 ÷ 4 = 15 km/h."
+    ],
+    "explanation": "She rode 3 hours uphill and 1 hour downhill, so 60 km took 4 hours total. Dividing 60 km by 4 hours gives 15 km/h.",
+    "missed_clue": "She spent 3 times longer riding uphill, so the slower speed pulls the average down below 20.",
+    "reward_coins": 60,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_mat_04",
+    "title": "Three-Switch Warehouse",
+    "category": "Mathematical Reasoning",
+    "difficulty": 2,
+    "question": "Outside a closed room are three switches (A, B, C) connected to three ordinary light bulbs inside. You can flip the switches however you want, then open the door just once to look inside. How can you tell which switch controls which bulb?",
+    "correct_answer": "Heat one bulb",
+    "accepted_answers": [
+      "heat",
+      "feel the heat",
+      "warm bulb",
+      "turn one on then off"
+    ],
+    "answer_aliases": [
+      "temperature",
+      "hot bulb",
+      "touch the bulbs",
+      "leave one on wait turn off"
+    ],
+    "hints": [
+      "Just seeing which bulb is ON or OFF only tells you 2 choices, not 3.",
+      "What else can you feel on a light bulb besides seeing its light?",
+      "Turn Switch A on for 5 minutes, turn A off and turn B on, then go inside: Lit = B, Warm & Off = A, Cold & Off = C!"
+    ],
+    "explanation": "Leave Switch A on for a few minutes to warm its bulb, then turn A off and turn B on before opening the door. Inside: the lit bulb is B, the warm unlit bulb is A, and the cold unlit bulb is C.",
+    "missed_clue": "Light bulbs get warm when left on, so you can feel heat as well as see light.",
+    "reward_coins": 60,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_mat_05",
+    "title": "The Snail's Well",
+    "category": "Mathematical Reasoning",
+    "difficulty": 3,
+    "question": "A snail starts at the bottom of a 10-meter well. Each day it climbs up 3 meters, and each night it slides back down 2 meters. At the end of which day does it reach the top?",
+    "correct_answer": "8",
+    "accepted_answers": [
+      "8",
+      "day 8",
+      "eight",
+      "8th day",
+      "8th"
+    ],
+    "answer_aliases": [
+      "eighth day",
+      "on day 8"
+    ],
+    "hints": [
+      "Do not just divide 10 by 1 meter per day.",
+      "Check how high the snail is after 7 full days and nights (7 meters).",
+      "On Day 8, it climbs +3 m from 7 m right up to 10 m and escapes before night!"
+    ],
+    "explanation": "After 7 days and nights, the snail reaches 7 meters. On Day 8, it climbs 3 meters to reach the 10-meter top and gets out before sliding back.",
+    "missed_clue": "Once it reaches the top on Day 8, it does not slide down again that night.",
+    "reward_coins": 80,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_mat_06",
+    "title": "Two-Fuse Hourglass",
+    "category": "Mathematical Reasoning",
+    "difficulty": 3,
+    "question": "You have two uneven ropes that each take 60 minutes to burn completely, even though parts burn fast and parts burn slow. How can you measure 45 minutes using only a lighter and the two ropes?",
+    "correct_answer": "Light one at both ends",
+    "accepted_answers": [
+      "light both ends",
+      "both ends",
+      "light fuse 1 at both ends"
+    ],
+    "answer_aliases": [
+      "burn both ends",
+      "both ends of first fuse and one of second"
+    ],
+    "hints": [
+      "If you light BOTH ends of one rope at the same time, it always finishes burning in 30 minutes.",
+      "At the start, light Rope 1 at both ends and Rope 2 at just one end.",
+      "When Rope 1 burns out at 30 minutes, light the other end of Rope 2—its remaining 30 minutes burn in 15 minutes (30 + 15 = 45)!"
+    ],
+    "explanation": "Light Rope 1 at both ends and Rope 2 at one end. After 30 minutes Rope 1 finishes. Immediately light the other end of Rope 2 so the rest burns in 15 minutes, giving 45 minutes total.",
+    "missed_clue": "Lighting a rope from both ends always cuts its remaining burn time in half.",
+    "reward_coins": 80,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_hid_01",
+    "title": "The Surgeon's Patient",
+    "category": "Hidden Assumptions",
+    "difficulty": 0,
+    "question": "Dr. Nair opens a chart for her youngest patient and sees her own last name and signature on the parent line. Yet Dr. Nair has never adopted and has no sons. How is the patient related to her?",
+    "correct_answer": "The patient is her daughter",
+    "accepted_answers": [
+      "daughter",
+      "her daughter",
+      "she is her daughter",
+      "a girl"
+    ],
+    "answer_aliases": [
+      "its her daughter",
+      "female child",
+      "her little girl"
+    ],
+    "hints": [
+      "Read carefully: '...has never adopted and has NO SONS.'",
+      "It never said Dr. Nair has no children!",
+      "The young patient is Dr. Nair's daughter."
+    ],
+    "explanation": "Having no sons does not mean having no children. The patient is Dr. Nair's daughter!",
+    "missed_clue": "You heard 'no sons' and assumed 'no children'.",
+    "reward_coins": 35,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_hid_02",
+    "title": "The Second Queen",
+    "category": "Hidden Assumptions",
+    "difficulty": 1,
+    "question": "In a legal chess game, White loses her Queen on move 22 with no rule breaks. Two moves later, White moves a Queen on the board again. How?",
+    "correct_answer": "Pawn promotion",
+    "accepted_answers": [
+      "pawn promotion",
+      "promoted a pawn",
+      "promotion",
+      "pawn became a queen",
+      "promote a pawn"
+    ],
+    "answer_aliases": [
+      "she promoted a pawn",
+      "pawn reached the back rank",
+      "new queen"
+    ],
+    "hints": [
+      "A player is not stuck with only one Queen for the whole game.",
+      "What happens when a pawn reaches the far side of the chess board?",
+      "White turned a pawn into a new Queen!"
+    ],
+    "explanation": "In chess, when a pawn reaches the opposite end of the board, you can promote it into a brand-new Queen.",
+    "missed_clue": "You assumed each player can only ever have one Queen.",
+    "reward_coins": 45,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_hid_03",
+    "title": "The Unread Book",
+    "category": "Hidden Assumptions",
+    "difficulty": 1,
+    "question": "A book has pages numbered 1 to 200 in order. If Tara tears out the single paper sheet with Page 7 on it, what other page number comes out with it?",
+    "correct_answer": "8",
+    "accepted_answers": [
+      "8",
+      "page 8",
+      "eight"
+    ],
+    "answer_aliases": [
+      "page eight",
+      "8th"
+    ],
+    "hints": [
+      "Think about how pages are printed on the front and back of a paper sheet.",
+      "Page 1 is the front of the first sheet, and Page 2 is on its back.",
+      "Every odd page shares a sheet with the next even number: 1&2, 3&4, 5&6, 7&8!"
+    ],
+    "explanation": "In normal books, odd numbers sit on the front of each sheet and the next even number is on the back. Tearing out Page 7 also removes Page 8.",
+    "missed_clue": "Page 6 is on the back of Page 5, while Page 8 is on the back of Page 7.",
+    "reward_coins": 45,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_hid_04",
+    "title": "The Elevator Raincoat",
+    "category": "Hidden Assumptions",
+    "difficulty": 2,
+    "question": "Kabir lives on Floor 14. On sunny days he rides the elevator down from 14, and coming home he stops at Floor 9 and walks the last 5 flights up. Only on rainy days does he ride all the way up to Floor 14! Why?",
+    "correct_answer": "He is too short to reach 14 without an umbrella",
+    "accepted_answers": [
+      "short",
+      "too short",
+      "uses his umbrella",
+      "umbrella reaches button"
+    ],
+    "answer_aliases": [
+      "cant reach button 14",
+      "short stature",
+      "umbrella to press 14",
+      "child"
+    ],
+    "hints": [
+      "It is not for exercise, and the elevator is not broken.",
+      "Think about what Kabir carries in his hand only when it rains.",
+      "Kabir is too short to reach button 14, so on rainy days he uses his umbrella to press it!"
+    ],
+    "explanation": "Kabir is short and can only reach up to button 9. When it rains, he carries an umbrella and uses it to poke button 14.",
+    "missed_clue": "You assumed everyone in the building can reach the top elevator buttons.",
+    "reward_coins": 60,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_hid_05",
+    "title": "The Silent Coin",
+    "category": "Hidden Assumptions",
+    "difficulty": 2,
+    "question": "A collector sells an old bronze coin stamped with '45 BC' in clean Roman letters. One look tells a museum expert it is a fake. What gave it away?",
+    "correct_answer": "BC wasn't stamped before Christ",
+    "accepted_answers": [
+      "bc",
+      "no bc",
+      "before christ",
+      "didnt use bc"
+    ],
+    "answer_aliases": [
+      "couldnt know christ would come",
+      "bc didnt exist in 45 bc",
+      "xlv bc"
+    ],
+    "hints": [
+      "Look at the letters stamped on the coin: '45 BC'.",
+      "How could someone in 45 BC know how many years away Year 1 AD was?",
+      "Nobody living in 45 BC would ever stamp 'BC' on a coin!"
+    ],
+    "explanation": "People living in 45 BC did not call their own time 'Before Christ'. That label was invented centuries later, so a real ancient coin could never say 'BC'.",
+    "missed_clue": "No ancient coin maker knew the calendar would later count backward from AD.",
+    "reward_coins": 60,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_hid_06",
+    "title": "The Re-Bought Heirloom",
+    "category": "Hidden Assumptions",
+    "difficulty": 3,
+    "question": "A shopkeeper buys an old watch for ₹600, sells it for ₹700, buys it back for ₹800, and sells it again for ₹900. How much total profit did she make?",
+    "correct_answer": "200",
+    "accepted_answers": [
+      "200",
+      "rs 200",
+      "200 rupees",
+      "two hundred"
+    ],
+    "answer_aliases": [
+      "+200",
+      "200 rs"
+    ],
+    "hints": [
+      "Do not worry about buying it back for more than ₹700.",
+      "Add up all the money she spent: 600 + 800 = ₹1,400.",
+      "Add up all the money she earned: 700 + 900 = ₹1,600. Now subtract!"
+    ],
+    "explanation": "She made ₹100 on the first sale (700 − 600) and ₹100 on the second sale (900 − 800), for a total profit of ₹200.",
+    "missed_clue": "Buying back at 800 and selling at 900 is a +₹100 profit, not a loss.",
+    "reward_coins": 80,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": false
+  },
+  {
+    "id": "r_spec_01",
+    "title": "Chapter 1 Bonus: The Silent Ferry",
+    "category": "Lateral Thinking",
+    "difficulty": 1,
+    "question": "Two hikers reach a deep river from opposite sides. A small boat at the edge can only hold one person at a time. Yet both hikers cross safely to the other side. How?",
+    "correct_answer": "They started on opposite banks",
+    "accepted_answers": [
+      "opposite sides",
+      "opposite banks",
+      "started on opposite sides"
+    ],
+    "answer_aliases": [
+      "they were on opposite sides",
+      "different sides",
+      "different banks"
+    ],
+    "hints": [
+      "The boat really holds only one person at a time.",
+      "Did the story say both hikers started on the same side of the river?",
+      "Hiker 1 rows across first and steps out—leaving the boat for Hiker 2 to row back the other way!"
+    ],
+    "explanation": "They started on opposite sides of the river. One hiker rowed across first, got off, and the second hiker rowed back to the other side.",
+    "missed_clue": "You pictured both hikers standing on the same side waiting to go the same way.",
+    "reward_coins": 70,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": true
+  },
+  {
+    "id": "r_spec_02",
+    "title": "Chapter 3 Bonus: The Three Gold Pouches",
+    "category": "Hidden Assumptions",
+    "difficulty": 2,
+    "question": "Three bags sit on a desk: Bag A has 2 Gold coins, Bag B has 1 Gold and 1 Silver coin, and Bag C has 2 Silver coins. You pick a random bag, pull out one coin, and it is Gold. What is the chance the OTHER coin in that same bag is also Gold?",
+    "correct_answer": "2/3",
+    "accepted_answers": [
+      "2/3",
+      "two thirds",
+      "0.67",
+      "66.7%"
+    ],
+    "answer_aliases": [
+      "two-thirds",
+      "2 out of 3"
+    ],
+    "hints": [
+      "Watch out—the answer is not 1/2!",
+      "Instead of counting bags, count every single Gold coin you could have picked first.",
+      "There are 3 Gold coins in total: 2 are in Bag A (with another Gold), and 1 is in Bag B (with a Silver) -> 2/3!"
+    ],
+    "explanation": "There are 3 Gold coins total you could have picked. Two of those Gold coins are in Bag A (whose partner is Gold), and only one is in Bag B (whose partner is Silver). So the chance is 2 out of 3 (2/3).",
+    "missed_clue": "You treated Bag A and Bag B as equally likely, forgetting Bag A has twice as many Gold coins!",
+    "reward_coins": 85,
+    "time_limit_seconds": 0.0,
+    "is_special_bonus": true
+  }
+]

@@ -1,0 +1,43 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://levels/level_02_shower_valve.gd" id="1_sv"]
+[ext_resource type="Script" path="res://levels/draggable_prop.gd" id="2_dp"]
+
+[node name="Level02ShowerValve" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_sv")
+
+[node name="StageArt" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ShowerHeadBtn" type="Control" parent="."]
+layout_mode = 0
+script = ExtResource("2_dp")
+
+[node name="SoapProp" type="Control" parent="."]
+layout_mode = 0
+script = ExtResource("2_dp")
+
+[node name="DuckProp" type="Control" parent="."]
+layout_mode = 0
+script = ExtResource("2_dp")
+
+[node name="BatherProp" type="Control" parent="."]
+layout_mode = 0
+script = ExtResource("2_dp")
+
+[node name="ValveKnob" type="Control" parent="."]
+layout_mode = 0
+script = ExtResource("2_dp")

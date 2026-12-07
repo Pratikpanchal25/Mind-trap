@@ -1,0 +1,173 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=15 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_definition.gd" id="2_pd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_object_data.gd" id="3_pod"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_slot_data.gd" id="4_psd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_rule_data.gd" id="5_prd"]
+
+[sub_resource type="Resource" id="obj_0"]
+script = ExtResource("3_pod")
+object_id = "dumbbell"
+display_name = "10kg Dumbbell"
+visual_type = "dumbbell"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(120.0, 290.0)
+stage_size = Vector2(310.0, 240.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 190.0
+z_order = 2
+initial_state = "default"
+weight = 10.0
+
+[sub_resource type="Resource" id="obj_1"]
+script = ExtResource("3_pod")
+object_id = "feather"
+display_name = "Feather"
+visual_type = "feather"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(145.0, 1020.0)
+stage_size = Vector2(270.0, 270.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+weight = 0.1
+
+[sub_resource type="Resource" id="obj_2"]
+script = ExtResource("3_pod")
+object_id = "apple"
+display_name = "Apple"
+visual_type = "apple"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(585.0, 1020.0)
+stage_size = Vector2(270.0, 270.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+weight = 0.3
+
+[sub_resource type="Resource" id="slot_0"]
+script = ExtResource("4_psd")
+slot_id = "s_left"
+label = "Left Pan (10 kg)"
+stage_position = Vector2(95.0, 310.0)
+stage_size = Vector2(360.0, 260.0)
+accepted_object_id = ""
+snap_on_drop = true
+slot_color = Color(0.980, 0.840, 0.360, 0.550)
+
+[sub_resource type="Resource" id="slot_1"]
+script = ExtResource("4_psd")
+slot_id = "s_right"
+label = "Right Pan (0 kg)"
+stage_position = Vector2(545.0, 310.0)
+stage_size = Vector2(360.0, 260.0)
+accepted_object_id = ""
+snap_on_drop = true
+slot_color = Color(0.980, 0.840, 0.360, 0.550)
+
+[sub_resource type="Resource" id="rule_0"]
+script = ExtResource("5_prd")
+rule_id = "win_off"
+trigger = 5
+source_id = "dumbbell"
+target_id = ""
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 0
+result_target_id = ""
+result_value = ""
+feedback_text = ""
+hero_expression = 2
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_1"]
+script = ExtResource("5_prd")
+rule_id = "w_f"
+trigger = 1
+source_id = "feather"
+target_id = "s_right"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "A feather won't balance 10 kg!"
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="rule_2"]
+script = ExtResource("5_prd")
+rule_id = "w_a"
+trigger = 1
+source_id = "apple"
+target_id = "s_right"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Way too light! Try clearing the left pan."
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="pdef_main"]
+script = ExtResource("2_pd")
+objects = Array[ExtResource("3_pod")]([SubResource("obj_0"), SubResource("obj_1"), SubResource("obj_2")])
+slots = Array[ExtResource("4_psd")]([SubResource("slot_0"), SubResource("slot_1")])
+rules = Array[ExtResource("5_prd")]([SubResource("rule_0"), SubResource("rule_1"), SubResource("rule_2")])
+solution_mode = 2
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 6
+title = "Fair Balance"
+prompt_text = "Make both sides of the scale equal."
+difficulty = 1
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("10 kg on the left is way heavier than an apple and a feather.", "What if both sides hold the exact same zero weight?", "Drag the heavy dumbbell OFF the left scale pan!")
+success_feedback = "Zero equals zero! Removing the heavy weight balances both sides."
+reward_coins = 25
+par_time_seconds = 25.0
+chapter_name = "Chapter 1: First Traps"
+puzzle_definition = SubResource("pdef_main")

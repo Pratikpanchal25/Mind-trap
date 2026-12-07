@@ -1,0 +1,36 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://levels/level_07_giraffe_apple.gd" id="1_ga"]
+[ext_resource type="Script" path="res://levels/draggable_prop.gd" id="2_dp"]
+
+[node name="Level07GiraffeApple" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_ga")
+
+[node name="GiraffeArt" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="StoolProp" type="Control" parent="."]
+layout_mode = 0
+script = ExtResource("2_dp")
+
+[node name="AppleProp" type="Control" parent="."]
+layout_mode = 0
+script = ExtResource("2_dp")
+
+[node name="GiraffeHead" type="Control" parent="."]
+layout_mode = 0
+z_index = 4
+script = ExtResource("2_dp")

@@ -1,0 +1,60 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://ui/components/screen_header.gd" id="1_sh"]
+[ext_resource type="Texture2D" path="res://assets/icons/icon_back.png" id="2_back"]
+[ext_resource type="Script" path="res://ui/components/juicy_button.gd" id="3_jb"]
+[ext_resource type="PackedScene" path="res://ui/components/coin_badge.tscn" id="4_cb"]
+[ext_resource type="Texture2D" path="res://assets/icons/icon_pause.png" id="5_pause"]
+
+[node name="ScreenHeader" type="HBoxContainer"]
+theme_override_constants/separation = 14
+script = ExtResource("1_sh")
+
+[node name="BackBtn" type="Button" parent="."]
+custom_minimum_size = Vector2(114, 114)
+layout_mode = 2
+size_flags_vertical = 4
+icon = ExtResource("2_back")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("3_jb")
+style_preset = 4
+corner_radius = 57
+
+[node name="TitlePill" type="PanelContainer" parent="."]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="TitleLabel" type="Label" parent="TitlePill"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.94, 0.72, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.04, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 44
+text = "Mind Trap"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 3
+
+[node name="CoinBadge" parent="." instance=ExtResource("4_cb")]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="ActionBtn" type="Button" parent="."]
+visible = false
+custom_minimum_size = Vector2(114, 114)
+layout_mode = 2
+size_flags_vertical = 4
+icon = ExtResource("5_pause")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("3_jb")
+style_preset = 4
+corner_radius = 57
+
+[node name="SymSpacer" type="Control" parent="."]
+visible = false
+custom_minimum_size = Vector2(114, 0)
+layout_mode = 2

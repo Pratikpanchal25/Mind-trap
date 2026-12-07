@@ -1,0 +1,40 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://levels/level_11_sticky_fly.gd" id="1_sf"]
+[ext_resource type="Script" path="res://levels/draggable_prop.gd" id="2_dp"]
+
+[node name="Level11StickyFly" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_sf")
+
+[node name="PondArt" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="FrogProp" type="Control" parent="."]
+layout_mode = 0
+script = ExtResource("2_dp")
+
+[node name="HoneyProp" type="Control" parent="."]
+layout_mode = 0
+script = ExtResource("2_dp")
+
+[node name="NetProp" type="Control" parent="."]
+layout_mode = 0
+script = ExtResource("2_dp")
+
+[node name="FlyProp" type="Control" parent="."]
+layout_mode = 0
+z_index = 4
+script = ExtResource("2_dp")

@@ -1,0 +1,155 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/settings_screen.gd" id="1_set"]
+[ext_resource type="Texture2D" path="res://assets/art/bg_riddle_cream.png" id="2_bg"]
+[ext_resource type="PackedScene" path="res://ui/components/screen_header.tscn" id="3_sh"]
+[ext_resource type="Script" path="res://ui/components/juicy_button.gd" id="4_jb"]
+
+[node name="SettingsScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_set")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Dim" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.12, 0.08, 0.18, 0.0)
+
+[node name="SafeArea" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -504.0
+offset_top = 84.0
+offset_right = 504.0
+offset_bottom = -60.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 28
+
+[node name="ScreenHeader" parent="SafeArea" instance=ExtResource("3_sh")]
+layout_mode = 2
+header_theme = 3
+title_text = "Settings"
+show_coins = false
+keep_center_symmetry = true
+
+[node name="CardWrap" type="CenterContainer" parent="SafeArea"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Card" type="PanelContainer" parent="SafeArea/CardWrap"]
+custom_minimum_size = Vector2(900, 0)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="SafeArea/CardWrap/Card"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="SfxRow" type="HBoxContainer" parent="SafeArea/CardWrap/Card/VBox"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SafeArea/CardWrap/Card/VBox/SfxRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.28, 0.15, 0.08, 1)
+theme_override_font_sizes/font_size = 38
+text = "Sound Effects"
+
+[node name="SfxToggle" type="Button" parent="SafeArea/CardWrap/Card/VBox/SfxRow"]
+custom_minimum_size = Vector2(176, 86)
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "ON"
+script = ExtResource("4_jb")
+style_preset = 0
+
+[node name="SfxSlider" type="HSlider" parent="SafeArea/CardWrap/Card/VBox"]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 0.85
+
+[node name="MusicRow" type="HBoxContainer" parent="SafeArea/CardWrap/Card/VBox"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SafeArea/CardWrap/Card/VBox/MusicRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.28, 0.15, 0.08, 1)
+theme_override_font_sizes/font_size = 38
+text = "Background Music"
+
+[node name="MusicToggle" type="Button" parent="SafeArea/CardWrap/Card/VBox/MusicRow"]
+custom_minimum_size = Vector2(176, 86)
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "ON"
+script = ExtResource("4_jb")
+style_preset = 0
+
+[node name="MusicSlider" type="HSlider" parent="SafeArea/CardWrap/Card/VBox"]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 0.65
+
+[node name="HapticsRow" type="HBoxContainer" parent="SafeArea/CardWrap/Card/VBox"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SafeArea/CardWrap/Card/VBox/HapticsRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.28, 0.15, 0.08, 1)
+theme_override_font_sizes/font_size = 38
+text = "Vibration / Haptics"
+
+[node name="HapticsToggle" type="Button" parent="SafeArea/CardWrap/Card/VBox/HapticsRow"]
+custom_minimum_size = Vector2(176, 86)
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "ON"
+script = ExtResource("4_jb")
+style_preset = 0
+
+[node name="Sep" type="HSeparator" parent="SafeArea/CardWrap/Card/VBox"]
+layout_mode = 2
+
+[node name="ResetBtn" type="Button" parent="SafeArea/CardWrap/Card/VBox"]
+custom_minimum_size = Vector2(0, 102)
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "Reset Progress"
+script = ExtResource("4_jb")
+style_preset = 1
+
+[node name="StatusLabel" type="Label" parent="SafeArea/CardWrap/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.34, 0.28, 1)
+theme_override_font_sizes/font_size = 28
+text = "Mind Trap • Progress Auto-Saved"
+horizontal_alignment = 1
+autowrap_mode = 2

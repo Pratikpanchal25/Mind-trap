@@ -1,0 +1,250 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=18 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_definition.gd" id="2_pd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_object_data.gd" id="3_pod"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_slot_data.gd" id="4_psd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_rule_data.gd" id="5_prd"]
+
+[sub_resource type="Resource" id="obj_0"]
+script = ExtResource("3_pod")
+object_id = "b1"
+display_name = "Bulb 1"
+visual_type = "bulb"
+color_tint = Color(1.0, 0.88, 0.25, 1.0)
+custom_label = ""
+stage_position = Vector2(85.0, 195.0)
+stage_size = Vector2(250.0, 330.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = false
+can_drag = false
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 0
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_1"]
+script = ExtResource("3_pod")
+object_id = "b2"
+display_name = "Bulb 2"
+visual_type = "bulb"
+color_tint = Color(1.0, 0.88, 0.25, 1.0)
+custom_label = ""
+stage_position = Vector2(375.0, 195.0)
+stage_size = Vector2(250.0, 330.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = false
+can_drag = false
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 0
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_2"]
+script = ExtResource("3_pod")
+object_id = "b3"
+display_name = "Loose Bulb 3"
+visual_type = "bulb"
+color_tint = Color(1.0, 0.88, 0.25, 1.0)
+custom_label = ""
+stage_position = Vector2(665.0, 195.0)
+stage_size = Vector2(250.0, 330.0)
+initial_rotation_deg = 270.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = false
+can_drag = false
+can_rotate = true
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 0
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_3"]
+script = ExtResource("3_pod")
+object_id = "sw1"
+display_name = "Switch Left"
+visual_type = "power_switch"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(160.0, 960.0)
+stage_size = Vector2(290.0, 280.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = false
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+cycle_states = PackedStringArray("default", "on")
+
+[sub_resource type="Resource" id="obj_4"]
+script = ExtResource("3_pod")
+object_id = "sw2"
+display_name = "Switch Right"
+visual_type = "power_switch"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(550.0, 960.0)
+stage_size = Vector2(290.0, 280.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = false
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+cycle_states = PackedStringArray("default", "on")
+
+[sub_resource type="Resource" id="rule_0"]
+script = ExtResource("5_prd")
+rule_id = "r_sw1"
+trigger = 0
+source_id = "sw1"
+target_id = ""
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 2
+result_target_id = "b1"
+result_value = "on"
+feedback_text = ""
+hero_expression = -1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_1"]
+script = ExtResource("5_prd")
+rule_id = "g_sw1"
+trigger = 0
+source_id = "sw1"
+target_id = ""
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 1
+result_target_id = ""
+result_value = "g1"
+feedback_text = ""
+hero_expression = -1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_2"]
+script = ExtResource("5_prd")
+rule_id = "r_sw2"
+trigger = 0
+source_id = "sw2"
+target_id = ""
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 2
+result_target_id = "b2"
+result_value = "on"
+feedback_text = ""
+hero_expression = -1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_3"]
+script = ExtResource("5_prd")
+rule_id = "g_sw2"
+trigger = 0
+source_id = "sw2"
+target_id = ""
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 1
+result_target_id = ""
+result_value = "g2"
+feedback_text = ""
+hero_expression = -1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_4"]
+script = ExtResource("5_prd")
+rule_id = "r_rot"
+trigger = 3
+source_id = "b3"
+target_id = ""
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 2
+result_target_id = "b3"
+result_value = "on"
+feedback_text = ""
+hero_expression = -1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_5"]
+script = ExtResource("5_prd")
+rule_id = "g_rot"
+trigger = 3
+source_id = "b3"
+target_id = ""
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 1
+result_target_id = ""
+result_value = "g3"
+feedback_text = ""
+hero_expression = -1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="pdef_main"]
+script = ExtResource("2_pd")
+objects = Array[ExtResource("3_pod")]([SubResource("obj_0"), SubResource("obj_1"), SubResource("obj_2"), SubResource("obj_3"), SubResource("obj_4")])
+slots = Array[ExtResource("4_psd")]([])
+rules = Array[ExtResource("5_prd")]([SubResource("rule_0"), SubResource("rule_1"), SubResource("rule_2"), SubResource("rule_3"), SubResource("rule_4"), SubResource("rule_5")])
+solution_mode = 0
+required_goals = PackedStringArray("g1", "g2", "g3")
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 25
+title = "Loose Bulb"
+prompt_text = "Turn ON all 3 light bulbs!"
+difficulty = 3
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("Switches control Bulbs 1 & 2, so why isn't Bulb 3 straight?", "Look closely at Bulb 3 — it's tilted loose in its socket!", "Flip both switches ON and tap Bulb 3 to screw it straight upright!")
+success_feedback = "Sharp troubleshooting! Flipping the switch + screwing in the loose bulb lit all three!"
+reward_coins = 40
+par_time_seconds = 40.0
+chapter_name = "Chapter 3: Clever Twists"
+puzzle_definition = SubResource("pdef_main")

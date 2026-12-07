@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 20
+title = "Fridge Challenge"
+prompt_text = "Put the elephant inside the fridge!"
+difficulty = 3
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("First open the fridge door.", "There is food blocking the shelves — take out the milk carton and cake box!", "Put the elephant inside, then tap the fridge door to close it!")
+success_feedback = "Classic joke turned real: Open, clear shelf, elephant in, close!"
+scene_path = "res://levels/level_20_fridge_elephant.tscn"
+reward_coins = 40
+par_time_seconds = 45.0
+chapter_name = "Chapter 3: Clever Twists"

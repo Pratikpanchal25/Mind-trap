@@ -1,0 +1,224 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=17 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_definition.gd" id="2_pd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_object_data.gd" id="3_pod"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_slot_data.gd" id="4_psd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_rule_data.gd" id="5_prd"]
+
+[sub_resource type="Resource" id="obj_0"]
+script = ExtResource("3_pod")
+object_id = "jar"
+display_name = "Pickle Jar"
+visual_type = "pickle_jar"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(250.0, 160.0)
+stage_size = Vector2(500.0, 580.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = false
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_1"]
+script = ExtResource("3_pod")
+object_id = "grip"
+display_name = "Rubber Grip"
+visual_type = "rubber_grip"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(65.0, 1030.0)
+stage_size = Vector2(270.0, 250.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_2"]
+script = ExtResource("3_pod")
+object_id = "wrench"
+display_name = "Wrench"
+visual_type = "wrench"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(365.0, 1030.0)
+stage_size = Vector2(270.0, 260.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_3"]
+script = ExtResource("3_pod")
+object_id = "scissors"
+display_name = "Scissors"
+visual_type = "scissors"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(665.0, 1030.0)
+stage_size = Vector2(270.0, 260.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+
+[sub_resource type="Resource" id="rule_0"]
+script = ExtResource("5_prd")
+rule_id = "s0_grip"
+trigger = 2
+source_id = "grip"
+target_id = "jar"
+required_step = 0
+required_source_state = ""
+required_target_state = ""
+result_action = 6
+result_target_id = "grip"
+result_value = "off"
+feedback_text = "Nice grip! Now tap the lid!"
+hero_expression = 1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_1"]
+script = ExtResource("5_prd")
+rule_id = "s0_hide"
+trigger = 2
+source_id = "grip"
+target_id = "jar"
+required_step = 0
+required_source_state = ""
+required_target_state = ""
+result_action = 4
+result_target_id = "grip"
+result_value = ""
+feedback_text = ""
+hero_expression = -1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_2"]
+script = ExtResource("5_prd")
+rule_id = "s1_open"
+trigger = 0
+source_id = "jar"
+target_id = ""
+required_step = 1
+required_source_state = ""
+required_target_state = ""
+result_action = 0
+result_target_id = "jar"
+result_value = "open"
+feedback_text = ""
+hero_expression = 2
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_3"]
+script = ExtResource("5_prd")
+rule_id = "w_tap0"
+trigger = 0
+source_id = "jar"
+target_id = ""
+required_step = 0
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Too slippery! Put something grippy on the lid."
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="rule_4"]
+script = ExtResource("5_prd")
+rule_id = "w_wr"
+trigger = 2
+source_id = "wrench"
+target_id = "jar"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Careful! Metal will crack the glass jar."
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="rule_5"]
+script = ExtResource("5_prd")
+rule_id = "w_sc"
+trigger = 2
+source_id = "scissors"
+target_id = "jar"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Scissors won't unscrew a jar lid!"
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="pdef_main"]
+script = ExtResource("2_pd")
+objects = Array[ExtResource("3_pod")]([SubResource("obj_0"), SubResource("obj_1"), SubResource("obj_2"), SubResource("obj_3")])
+slots = Array[ExtResource("4_psd")]([])
+rules = Array[ExtResource("5_prd")]([SubResource("rule_0"), SubResource("rule_1"), SubResource("rule_2"), SubResource("rule_3"), SubResource("rule_4"), SubResource("rule_5")])
+solution_mode = 2
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 8
+title = "Tight Pickle Jar"
+prompt_text = "Open the tightly sealed pickle jar."
+difficulty = 1
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("Metal tools could shatter the glass jar!", "What gives your hand extra grip on a slippery lid?", "Wrap the red rubber grip pad onto the jar, then tap the lid!")
+success_feedback = "Great grip! Wrapping the lid gave all the torque you needed."
+reward_coins = 30
+par_time_seconds = 30.0
+chapter_name = "Chapter 1: First Traps"
+puzzle_definition = SubResource("pdef_main")

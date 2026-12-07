@@ -1,0 +1,283 @@
+[gd_scene format=3 uid="uid://cffubbnpl66q2"]
+
+[ext_resource type="Script" uid="uid://6v3tkcm3moxd" path="res://scenes/screens/main_menu.gd" id="1_mm"]
+[ext_resource type="Texture2D" uid="uid://bcmqbb5jo0hn8" path="res://assets/art/bg_study_room.png" id="2_bg"]
+[ext_resource type="PackedScene" path="res://ui/components/coin_badge.tscn" id="3_cb"]
+[ext_resource type="Script" uid="uid://dgrdl5tywo7be" path="res://ui/components/juicy_button.gd" id="4_jb"]
+[ext_resource type="Texture2D" uid="uid://01wic884uofe" path="res://assets/icons/icon_sound_on.png" id="5_snd"]
+[ext_resource type="Texture2D" uid="uid://dpuqq6i1vd0yo" path="res://assets/icons/icon_music_on.png" id="6_mus"]
+[ext_resource type="Texture2D" uid="uid://i1hrgesy4pvm" path="res://assets/art/logo_mind_trap.png" id="7_logo"]
+[ext_resource type="PackedScene" path="res://characters/hero_character.tscn" id="8_hero"]
+[ext_resource type="Texture2D" uid="uid://8faqs67gwd8r" path="res://assets/icons/icon_mode_puzzle.png" id="9_puz"]
+[ext_resource type="Texture2D" uid="uid://bmcrfvllvyl2k" path="res://assets/icons/icon_mode_riddle.png" id="10_rid"]
+[ext_resource type="Texture2D" uid="uid://c0yc6d62gqam5" path="res://assets/icons/icon_grid.png" id="12_grid"]
+[ext_resource type="Texture2D" uid="uid://bey1kt55rm2lr" path="res://assets/icons/icon_settings.png" id="13_set"]
+[ext_resource type="PackedScene" path="res://ui/components/player_profile_badge.tscn" id="14_ppb"]
+
+[node name="MainMenu" type="Control" unique_id=752668978]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mm")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1668502248]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="SoftScrim" type="ColorRect" parent="." unique_id=1986600330]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.12, 0.07, 0.14, 0.0)
+
+[node name="SafeArea" type="VBoxContainer" parent="." unique_id=1095309735]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -504.0
+offset_top = 84.0
+offset_right = 504.0
+offset_bottom = -60.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="TopBar" type="HBoxContainer" parent="SafeArea" unique_id=1932672268]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="PlayerProfileBadge" parent="SafeArea/TopBar" unique_id=24916643 instance=ExtResource("14_ppb")]
+size_flags_vertical = 4
+
+[node name="Spacer" type="Control" parent="SafeArea/TopBar" unique_id=2134112920]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CoinBadge" parent="SafeArea/TopBar" unique_id=802348369 instance=ExtResource("3_cb")]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="AudioRow" type="HBoxContainer" parent="SafeArea/TopBar" unique_id=888521245]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+
+[node name="SoundBtn" type="Button" parent="SafeArea/TopBar/AudioRow" unique_id=1283505012]
+custom_minimum_size = Vector2(88, 88)
+layout_mode = 2
+icon = ExtResource("5_snd")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_jb")
+style_preset = 3
+
+[node name="MusicBtn" type="Button" parent="SafeArea/TopBar/AudioRow" unique_id=989499140]
+custom_minimum_size = Vector2(88, 88)
+layout_mode = 2
+icon = ExtResource("6_mus")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_jb")
+style_preset = 3
+
+[node name="TopFlex" type="Control" parent="SafeArea" unique_id=1732966818]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="LogoWrap" type="CenterContainer" parent="SafeArea" unique_id=2088759730]
+layout_mode = 2
+
+[node name="LogoRect" type="TextureRect" parent="SafeArea/LogoWrap" unique_id=280475156]
+custom_minimum_size = Vector2(660, 350)
+layout_mode = 2
+texture = ExtResource("7_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HeroWrap" type="CenterContainer" parent="SafeArea" unique_id=1861962226]
+layout_mode = 2
+
+[node name="HeroCharacter" parent="SafeArea/HeroWrap" unique_id=2026143210 instance=ExtResource("8_hero")]
+custom_minimum_size = Vector2(380, 380)
+layout_mode = 2
+show_lightbulb = true
+
+[node name="ModeHeading" type="Label" parent="SafeArea" unique_id=1623058709]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.96, 0.88, 1)
+theme_override_colors/font_outline_color = Color(0.18, 0.09, 0.06, 1)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 40
+text = "Choose Your Mode"
+horizontal_alignment = 1
+
+[node name="ButtonsStack" type="VBoxContainer" parent="SafeArea" unique_id=1310020774]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="VisualBtn" type="Button" parent="SafeArea/ButtonsStack" unique_id=1531132730]
+custom_minimum_size = Vector2(920, 166)
+layout_mode = 2
+size_flags_horizontal = 4
+script = ExtResource("4_jb")
+corner_radius = 48
+
+[node name="HBox" type="HBoxContainer" parent="SafeArea/ButtonsStack/VisualBtn" unique_id=1614111646]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 28.0
+offset_top = 14.0
+offset_right = -28.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 22
+
+[node name="Icon" type="TextureRect" parent="SafeArea/ButtonsStack/VisualBtn/HBox" unique_id=1796433898]
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("9_puz")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextCol" type="VBoxContainer" parent="SafeArea/ButtonsStack/VisualBtn/HBox" unique_id=1131740447]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="SafeArea/ButtonsStack/VisualBtn/HBox/TextCol" unique_id=699176093]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28, 0.15, 0.08, 1)
+theme_override_font_sizes/font_size = 44
+text = "Visual Puzzles"
+horizontal_alignment = 1
+
+[node name="SubLabel" type="Label" parent="SafeArea/ButtonsStack/VisualBtn/HBox/TextCol" unique_id=2091350194]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.24, 0.1, 1)
+theme_override_font_sizes/font_size = 28
+text = "(Level 1)"
+horizontal_alignment = 1
+
+[node name="Chevron" type="Label" parent="SafeArea/ButtonsStack/VisualBtn/HBox" unique_id=1804857278]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.32, 0.16, 0.08, 1)
+theme_override_font_sizes/font_size = 54
+text = "›"
+vertical_alignment = 1
+
+[node name="RiddleBtn" type="Button" parent="SafeArea/ButtonsStack" unique_id=2025332783]
+custom_minimum_size = Vector2(920, 166)
+layout_mode = 2
+size_flags_horizontal = 4
+script = ExtResource("4_jb")
+style_preset = 5
+corner_radius = 48
+
+[node name="HBox" type="HBoxContainer" parent="SafeArea/ButtonsStack/RiddleBtn" unique_id=264890334]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 28.0
+offset_top = 14.0
+offset_right = -28.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 22
+
+[node name="Icon" type="TextureRect" parent="SafeArea/ButtonsStack/RiddleBtn/HBox" unique_id=1275585869]
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("10_rid")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextCol" type="VBoxContainer" parent="SafeArea/ButtonsStack/RiddleBtn/HBox" unique_id=3032457]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="SafeArea/ButtonsStack/RiddleBtn/HBox/TextCol" unique_id=198988276]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 44
+text = "Riddle Challenge"
+horizontal_alignment = 1
+
+[node name="SubLabel" type="Label" parent="SafeArea/ButtonsStack/RiddleBtn/HBox/TextCol" unique_id=575172461]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 28
+text = "(0 / 48)"
+horizontal_alignment = 1
+
+[node name="Chevron" type="Label" parent="SafeArea/ButtonsStack/RiddleBtn/HBox" unique_id=443129655]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.96, 0.9, 1)
+theme_override_font_sizes/font_size = 54
+text = "›"
+vertical_alignment = 1
+
+[node name="UtilityRow" type="HBoxContainer" parent="SafeArea" unique_id=979737195]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="LevelsBtn" type="Button" parent="SafeArea/UtilityRow" unique_id=1201864729]
+custom_minimum_size = Vector2(450, 112)
+layout_mode = 2
+theme_override_constants/icon_max_width = 44
+theme_override_font_sizes/font_size = 34
+text = "  All Levels"
+icon = ExtResource("12_grid")
+script = ExtResource("4_jb")
+style_preset = 1
+
+[node name="SettingsBtn" type="Button" parent="SafeArea/UtilityRow" unique_id=1304283780]
+custom_minimum_size = Vector2(450, 112)
+layout_mode = 2
+theme_override_constants/icon_max_width = 44
+theme_override_font_sizes/font_size = 34
+text = "  Settings"
+icon = ExtResource("13_set")
+script = ExtResource("4_jb")
+style_preset = 1
+
+[node name="BottomFlex" type="Control" parent="SafeArea" unique_id=1978755211]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2

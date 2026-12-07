@@ -1,0 +1,173 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=14 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_definition.gd" id="2_pd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_object_data.gd" id="3_pod"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_slot_data.gd" id="4_psd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_rule_data.gd" id="5_prd"]
+
+[sub_resource type="Resource" id="obj_0"]
+script = ExtResource("3_pod")
+object_id = "baby"
+display_name = "Crying Baby"
+visual_type = "baby"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(250.0, 150.0)
+stage_size = Vector2(500.0, 470.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = false
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_1"]
+script = ExtResource("3_pod")
+object_id = "pacifier"
+display_name = "Pacifier"
+visual_type = "pacifier"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(620.0, 815.0)
+stage_size = Vector2(220.0, 220.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = true
+hidden_under_id = "pillow"
+reveal_distance = 190.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_2"]
+script = ExtResource("3_pod")
+object_id = "pillow"
+display_name = "Pillow"
+visual_type = "pillow"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(560.0, 750.0)
+stage_size = Vector2(350.0, 320.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 200.0
+z_order = 3
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_3"]
+script = ExtResource("3_pod")
+object_id = "rattle"
+display_name = "Noisy Rattle"
+visual_type = "rattle"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(110.0, 775.0)
+stage_size = Vector2(280.0, 280.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+
+[sub_resource type="Resource" id="rule_0"]
+script = ExtResource("5_prd")
+rule_id = "s0_pil"
+trigger = 5
+source_id = "pillow"
+target_id = ""
+required_step = 0
+required_source_state = ""
+required_target_state = ""
+result_action = 6
+result_target_id = ""
+result_value = ""
+feedback_text = ""
+hero_expression = 1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_1"]
+script = ExtResource("5_prd")
+rule_id = "s1_pac"
+trigger = 2
+source_id = "pacifier"
+target_id = "baby"
+required_step = 1
+required_source_state = ""
+required_target_state = ""
+result_action = 0
+result_target_id = "baby"
+result_value = "happy"
+feedback_text = ""
+hero_expression = 2
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_2"]
+script = ExtResource("5_prd")
+rule_id = "w_rat"
+trigger = 2
+source_id = "rattle"
+target_id = "baby"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Shh! A noisy rattle only makes more noise!"
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="pdef_main"]
+script = ExtResource("2_pd")
+objects = Array[ExtResource("3_pod")]([SubResource("obj_0"), SubResource("obj_1"), SubResource("obj_2"), SubResource("obj_3")])
+slots = Array[ExtResource("4_psd")]([])
+rules = Array[ExtResource("5_prd")]([SubResource("rule_0"), SubResource("rule_1"), SubResource("rule_2")])
+solution_mode = 2
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 23
+title = "Quiet the Crib"
+prompt_text = "Calm the crying baby quietly."
+difficulty = 3
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("Loud toys will wake up the whole house!", "Check underneath the soft crib pillow.", "Slide the pillow aside, then give the pacifier to the baby!")
+success_feedback = "Sweet dreams! A gentle pacifier calmed the baby in an instant."
+reward_coins = 40
+par_time_seconds = 35.0
+chapter_name = "Chapter 3: Clever Twists"
+puzzle_definition = SubResource("pdef_main")

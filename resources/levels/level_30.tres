@@ -1,0 +1,305 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=21 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_definition.gd" id="2_pd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_object_data.gd" id="3_pod"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_slot_data.gd" id="4_psd"]
+[ext_resource type="Script" path="res://scripts/resources/puzzle_rule_data.gd" id="5_prd"]
+
+[sub_resource type="Resource" id="obj_0"]
+script = ExtResource("3_pod")
+object_id = "vault"
+display_name = "Trophy Vault"
+visual_type = "trophy_vault"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(190.0, 115.0)
+stage_size = Vector2(450.0, 450.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = false
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_1"]
+script = ExtResource("3_pod")
+object_id = "dog"
+display_name = "Guard Dog"
+visual_type = "dog"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(585.0, 360.0)
+stage_size = Vector2(340.0, 340.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = false
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_2"]
+script = ExtResource("3_pod")
+object_id = "vkey"
+display_name = "Vault Key"
+visual_type = "key"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(140.0, 745.0)
+stage_size = Vector2(220.0, 200.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = true
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 1
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_3"]
+script = ExtResource("3_pod")
+object_id = "ice"
+display_name = "Giant Ice"
+visual_type = "ice_block"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(85.0, 675.0)
+stage_size = Vector2(330.0, 330.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = false
+can_drag = false
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+
+[sub_resource type="Resource" id="obj_4"]
+script = ExtResource("3_pod")
+object_id = "lamp"
+display_name = "Warm Lamp"
+visual_type = "desk_lamp"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(585.0, 765.0)
+stage_size = Vector2(310.0, 320.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 3
+initial_state = "default"
+cycle_states = PackedStringArray("default", "on")
+
+[sub_resource type="Resource" id="obj_5"]
+script = ExtResource("3_pod")
+object_id = "bone"
+display_name = "Tasty Bone"
+visual_type = "bone"
+color_tint = Color(1.000, 1.000, 1.000, 1.000)
+custom_label = ""
+stage_position = Vector2(125.0, 1165.0)
+stage_size = Vector2(290.0, 220.0)
+initial_rotation_deg = 0.0
+target_rotation_deg = 0.0
+rotation_step_deg = 90.0
+can_tap = true
+can_drag = true
+can_rotate = false
+is_connectable = false
+return_on_miss = false
+is_hidden = false
+hidden_under_id = ""
+reveal_distance = 170.0
+z_order = 2
+initial_state = "default"
+
+[sub_resource type="Resource" id="rule_0"]
+script = ExtResource("5_prd")
+rule_id = "melt_hide"
+trigger = 2
+source_id = "lamp"
+target_id = "ice"
+required_step = -1
+required_source_state = "on"
+required_target_state = ""
+result_action = 4
+result_target_id = "ice"
+result_value = ""
+feedback_text = ""
+hero_expression = 1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_1"]
+script = ExtResource("5_prd")
+rule_id = "melt_rev"
+trigger = 2
+source_id = "lamp"
+target_id = "ice"
+required_step = -1
+required_source_state = "on"
+required_target_state = ""
+result_action = 3
+result_target_id = "vkey"
+result_value = ""
+feedback_text = ""
+hero_expression = -1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_2"]
+script = ExtResource("5_prd")
+rule_id = "w_lamp_off"
+trigger = 2
+source_id = "lamp"
+target_id = "ice"
+required_step = -1
+required_source_state = "default"
+required_target_state = ""
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "Tap the lamp to turn it ON so it radiates heat!"
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="rule_3"]
+script = ExtResource("5_prd")
+rule_id = "feed_dog"
+trigger = 2
+source_id = "bone"
+target_id = "dog"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 2
+result_target_id = "dog"
+result_value = "happy"
+feedback_text = "Good pup! Now the vault is unguarded."
+hero_expression = 1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_4"]
+script = ExtResource("5_prd")
+rule_id = "feed_hide"
+trigger = 2
+source_id = "bone"
+target_id = "dog"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 4
+result_target_id = "bone"
+result_value = ""
+feedback_text = ""
+hero_expression = -1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_5"]
+script = ExtResource("5_prd")
+rule_id = "unlock_v_ready"
+trigger = 2
+source_id = "bone"
+target_id = "dog"
+required_step = -1
+required_source_state = ""
+required_target_state = ""
+result_action = 2
+result_target_id = "vault"
+result_value = "ready"
+feedback_text = ""
+hero_expression = -1
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_6"]
+script = ExtResource("5_prd")
+rule_id = "win_vault"
+trigger = 2
+source_id = "vkey"
+target_id = "vault"
+required_step = -1
+required_source_state = ""
+required_target_state = "ready"
+result_action = 0
+result_target_id = "vault"
+result_value = "open"
+feedback_text = ""
+hero_expression = 2
+sfx_name = "pop"
+one_shot = true
+
+[sub_resource type="Resource" id="rule_7"]
+script = ExtResource("5_prd")
+rule_id = "w_guarded"
+trigger = 2
+source_id = "vkey"
+target_id = "vault"
+required_step = -1
+required_source_state = ""
+required_target_state = "default"
+result_action = 7
+result_target_id = ""
+result_value = ""
+feedback_text = "The guard dog won't let you near the lock! Distract it first."
+hero_expression = -1
+sfx_name = "pop"
+one_shot = false
+
+[sub_resource type="Resource" id="pdef_main"]
+script = ExtResource("2_pd")
+objects = Array[ExtResource("3_pod")]([SubResource("obj_0"), SubResource("obj_1"), SubResource("obj_2"), SubResource("obj_3"), SubResource("obj_4"), SubResource("obj_5")])
+slots = Array[ExtResource("4_psd")]([])
+rules = Array[ExtResource("5_prd")]([SubResource("rule_0"), SubResource("rule_1"), SubResource("rule_2"), SubResource("rule_3"), SubResource("rule_4"), SubResource("rule_5"), SubResource("rule_6"), SubResource("rule_7")])
+solution_mode = 2
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 30
+title = "The Grand Trophy"
+prompt_text = "Unlock Leo's Grand Trophy Vault!"
+difficulty = 4
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("Turn ON and move the warm lamp onto the ice block to melt it.", "Don't forget to distract the guard dog with the bone!", "Once the dog is distracted and the key is free, unlock the Trophy Vault!")
+success_feedback = "Grand Champion! You solved every single Mind Trap in the collection!"
+reward_coins = 60
+par_time_seconds = 60.0
+chapter_name = "Chapter 4: Master Traps"
+puzzle_definition = SubResource("pdef_main")

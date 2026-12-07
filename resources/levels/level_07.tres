@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 7
+title = "High Apple"
+prompt_text = "Help the giraffe eat the high apple."
+difficulty = 1
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("That little step stool is nowhere near tall enough.", "Giraffes are famous for their stretchy long necks!", "Drag the giraffe's head straight upward to the apple!")
+success_feedback = "Stretch! A little neck boost reached the sweetest apple on the tree."
+scene_path = "res://levels/level_07_giraffe_apple.tscn"
+reward_coins = 25
+par_time_seconds = 25.0
+chapter_name = "Chapter 1: First Traps"

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_data.gd" id="1_ld"]
+
+[resource]
+script = ExtResource("1_ld")
+level_id = 26
+title = "Gravity Box"
+prompt_text = "Get the gold crown out of the welded steel box."
+difficulty = 4
+background_path = "res://assets/art/bg_brain_canvas.png"
+env_tint = Color(1.000, 1.000, 1.000, 1.000)
+env_particles = "none"
+hints = PackedStringArray("The top padlock is welded shut — keys and crowbars won't break it.", "Look at the open slit on the bottom of the box!", "Tap the box twice to flip it upside down (180 deg) so gravity drops the crown out!")
+success_feedback = "Physics over brute force! Flipping it upside down let gravity do the work."
+scene_path = "res://levels/level_26_gravity_box.tscn"
+reward_coins = 45
+par_time_seconds = 40.0
+chapter_name = "Chapter 4: Master Traps"
